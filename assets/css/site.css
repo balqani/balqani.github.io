@@ -1,0 +1,922 @@
+/* Merriweather (Sorkin Type, OFL) — main text typeface */
+/* merriweather-cyrillic-ext-400-normal */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../fonts/merriweather-cyrillic-ext-400-normal.woff2") format('woff2');
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+/* merriweather-cyrillic-400-normal */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../fonts/merriweather-cyrillic-400-normal.woff2") format('woff2');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+/* merriweather-latin-ext-400-normal */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../fonts/merriweather-latin-ext-400-normal.woff2") format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+/* merriweather-latin-400-normal */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../fonts/merriweather-latin-400-normal.woff2") format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* merriweather-cyrillic-ext-700-normal */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("../fonts/merriweather-cyrillic-ext-700-normal.woff2") format('woff2');
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+/* merriweather-cyrillic-700-normal */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("../fonts/merriweather-cyrillic-700-normal.woff2") format('woff2');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+/* merriweather-latin-ext-700-normal */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("../fonts/merriweather-latin-ext-700-normal.woff2") format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+/* merriweather-latin-700-normal */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("../fonts/merriweather-latin-700-normal.woff2") format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* merriweather-cyrillic-ext-400-italic */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../fonts/merriweather-cyrillic-ext-400-italic.woff2") format('woff2');
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+/* merriweather-cyrillic-400-italic */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../fonts/merriweather-cyrillic-400-italic.woff2") format('woff2');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+/* merriweather-latin-ext-400-italic */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../fonts/merriweather-latin-ext-400-italic.woff2") format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+/* merriweather-latin-400-italic */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../fonts/merriweather-latin-400-italic.woff2") format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* merriweather-cyrillic-ext-700-italic */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url("../fonts/merriweather-cyrillic-ext-700-italic.woff2") format('woff2');
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+/* merriweather-cyrillic-700-italic */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url("../fonts/merriweather-cyrillic-700-italic.woff2") format('woff2');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+/* merriweather-latin-ext-700-italic */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url("../fonts/merriweather-latin-ext-700-italic.woff2") format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+/* merriweather-latin-700-italic */
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url("../fonts/merriweather-latin-700-italic.woff2") format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* Bitcoin sign ₿ always in Merriweather */
+@font-face { font-family: "BTC Merriweather"; src: url("../fonts/merriweather-latin-ext-400-normal.woff2") format("woff2"); font-weight: 400; unicode-range: U+20BF; }
+@font-face { font-family: "BTC Merriweather"; src: url("../fonts/merriweather-latin-ext-700-normal.woff2") format("woff2"); font-weight: 700; unicode-range: U+20BF; }
+@font-face { font-family: "Salawat"; src: url("../fonts/salawat.woff2") format("woff2"); unicode-range: U+FDFA; }
+
+:root { --md-text-font: "Salawat", "Merriweather"; }
+
+/* ---------- Colours ----------
+   Light: warm off-white paper and soft black ink, contrast about 14:1 (pure black on pure white is 21:1 and tires the eyes).
+   Dark (the default): warm near-black and warm off-white, contrast about 12:1 — no glare and no blur.
+   Secondary text stays above 6:1 in both. */
+[data-md-color-scheme="default"],
+[data-md-color-scheme="default"][data-md-color-primary] {
+  --ink: #2d2a26;
+  --ink-soft: #5f5a51;
+  --rule: #dcd7cc;
+  --link: #1f5d4c;
+  --quote-bg: #f3f1eb;
+  --paper: #fcfbf8;
+  --md-default-bg-color: var(--paper);
+  --md-default-fg-color: #2d2a26;
+  --md-default-fg-color--light: rgba(45, 42, 38, 0.62);
+  --md-default-fg-color--lighter: rgba(45, 42, 38, 0.32);
+  --md-default-fg-color--lightest: rgba(45, 42, 38, 0.07);
+  --md-typeset-color: #2d2a26;
+  --md-typeset-a-color: #1f5d4c;
+  --md-accent-fg-color: #1f5d4c;
+  --md-primary-fg-color: var(--paper);
+  --md-primary-bg-color: #2d2a26;
+  --md-primary-bg-color--light: #5f5a51;
+}
+[data-md-color-scheme="slate"],
+[data-md-color-scheme="slate"][data-md-color-primary] {
+  --ink: #ddd6c9;
+  --ink-soft: #a39c90;
+  --rule: #36332e;
+  --link: #92cfba;
+  --quote-bg: #23211e;
+  --paper: #1b1a17;
+  --md-default-bg-color: var(--paper);
+  --md-default-bg-color--light: rgba(27, 26, 23, 0.54);
+  --md-default-bg-color--lighter: rgba(27, 26, 23, 0.26);
+  --md-default-bg-color--lightest: rgba(27, 26, 23, 0.07);
+  --md-default-fg-color: #ddd6c9;
+  --md-default-fg-color--light: rgba(221, 214, 201, 0.62);
+  --md-default-fg-color--lighter: rgba(221, 214, 201, 0.32);
+  --md-default-fg-color--lightest: rgba(221, 214, 201, 0.1);
+  --md-code-bg-color: #23211e;
+  --md-typeset-color: #ddd6c9;
+  --md-typeset-a-color: #92cfba;
+  --md-accent-fg-color: #92cfba;
+  --md-primary-fg-color: var(--paper);
+  --md-primary-bg-color: #ddd6c9;
+  --md-primary-bg-color--light: #a39c90;
+}
+/* dark header and mobile menu title: same paper as the page, thin rule underneath (the theme makes them near-black) */
+[data-md-color-scheme="slate"][data-md-color-primary] .md-header,
+[data-md-color-scheme="slate"][data-md-color-primary] .md-nav--primary .md-nav__title[for="__drawer"] {
+  background-color: var(--paper); color: var(--ink);
+}
+[data-md-color-scheme="slate"] .md-header { box-shadow: none; border-bottom: 1px solid var(--rule); }
+[data-md-color-scheme="slate"] .md-search__form { background-color: var(--quote-bg); }
+
+/* header: white with a thin rule, like tahakum */
+[data-md-color-scheme="default"] .md-header { box-shadow: none; border-bottom: 1px solid var(--rule); }
+[data-md-color-scheme="default"] .md-header[data-md-state="shadow"],
+[data-md-color-scheme="default"] .md-header--shadow { box-shadow: none; }
+[data-md-color-scheme="default"] .md-search__form { background-color: var(--quote-bg); }
+
+/* ---------- Text ---------- */
+.md-typeset { font-size: 0.9rem; line-height: 1.65; color: var(--ink); }
+.md-typeset h1 { font-weight: 700; color: var(--ink); margin-bottom: 0.6em; }
+.md-typeset h2 { font-weight: 700; margin-top: 2em; padding-top: 0.6em; border-top: 1px solid var(--rule); }
+.md-typeset h3 { font-size: 1.02em; font-weight: 700; margin: 2em 0 0.5em; }
+.md-typeset hr { border-bottom-color: var(--rule); }
+/* text column of about 60–70 characters per line */
+.md-content { max-width: 38rem; }
+
+/* a part of a longer text: «Часть вторая.» is the heading, the part's name stands under it in smaller type
+   (# Часть вторая. <span class="part-name">…</span>) — a long name does not fill half a phone's screen */
+.md-typeset h1 .part-name { display: block; margin-top: 0.35em; font-size: 0.62em; line-height: 1.35; letter-spacing: 0; }
+.md-typeset h1 .part-name + .headerlink { display: none; }   /* else the «#» takes an empty line under the name */
+
+/* translator note */
+.md-typeset .tr-note { font-size: 0.86em; color: var(--ink-soft); margin: 0 0 1em; }
+
+/* ---------- Quotes ---------- */
+/* ordinary quote: words of a scholar, a book */
+.md-typeset blockquote {
+  color: var(--ink);
+  border-left: 3px solid var(--rule);
+  padding: 0.1em 0 0.1em 1.1rem;
+  margin: 1.2em 0 0.6em;
+}
+.md-typeset blockquote strong { font-weight: 700; }
+/* verse of the Qur'an — {: .ayah} */
+.md-typeset blockquote:has(.ayah) {
+  border-left: none;
+  background: var(--quote-bg);
+  padding: 0.9rem 1.2rem;
+  color: var(--ink);
+  font-size: 1.05em;
+}
+/* hadith — {: .hadith} */
+.md-typeset blockquote:has(.hadith) { border-left: 3px solid var(--link); color: var(--ink); }
+
+/* ---------- Sources under quotes ---------- */
+.md-typeset .source,
+.md-typeset p.src { font-size: 0.82em; color: var(--ink-soft); }
+.md-typeset .source { display: block; margin-top: 0.4em; }
+.md-typeset p.src { margin: 0.25em 0 0.2em; }
+.md-typeset p.att-cont { margin-top: 1.4em; margin-bottom: 0.4em; }
+
+/* ---------- "Download PDF" button ---------- */
+.md-typeset .md-button { font-size: 0.75rem; padding: 0.45em 1.2em; margin-bottom: 0.6em; }
+.md-typeset .md-button--primary { background-color: var(--link); border-color: var(--link); color: #fff; }
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary { color: #12221d; }
+.md-typeset .md-button--primary:hover { filter: brightness(1.12); background-color: var(--link); border-color: var(--link); }
+
+/* ---------- Rubric page: list of books and articles (verouchenie/index.md; arranged by hooks/rubriki.py) ---------- */
+.md-typeset .tr-lead { font-size: 1.05em; color: var(--ink-soft); margin: 0 0 1.6em; }
+.md-typeset .tr-cards { border-top: 1px solid var(--rule); }
+/* one entry; the whole entry opens the text */
+.md-typeset .tr-card { position: relative; padding: 1.5rem 0; border-bottom: 1px solid var(--rule); }
+.md-typeset .tr-body > p { margin: 0; }
+.md-typeset .tr-kicker { display: flex; flex-wrap: wrap; gap: 0 0.5rem; font-size: 0.74em; color: var(--ink-soft); }
+.md-typeset .tr-kicker > span + span::before { content: "·"; margin-right: 0.5rem; }
+.md-typeset .tr-tag { color: var(--c-tr); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+/* the title is h2 in a plain list and h3 under «Главное» / «Книги» / «Статьи» */
+.md-typeset .tr-title { margin: 0.35rem 0 0.15rem; padding: 0; border: 0; font-size: 1.3em; font-weight: 700; line-height: 1.3; }
+.md-typeset .tr-title a { color: var(--ink); }
+.md-typeset .tr-title a::after { content: ""; position: absolute; inset: 0; }   /* whole entry is clickable */
+.md-typeset .tr-card:hover .tr-title a { color: var(--link); }
+.md-typeset .tr-by { font-size: 0.85em; color: var(--ink-soft); font-style: italic; }
+.md-typeset .tr-body > .tr-desc { margin-top: 0.6em; font-size: 0.95em; line-height: 1.6; }
+.md-typeset .tr-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.85em !important; }
+.md-typeset .tr-actions a {
+  position: relative; z-index: 1;   /* above the whole-entry link */
+  font-size: 0.72rem; padding: 0.2em 0.75em; border: 1px solid var(--rule); border-radius: 3px; color: var(--ink);
+}
+.md-typeset .tr-actions a:hover { border-color: var(--link); color: var(--link); }
+.md-typeset .tr-contact { margin-top: 2em; font-size: 0.85em; color: var(--ink-soft); }
+/* «Главное», «Книги», «Статьи» — small headings, like «Последнее» on the home page */
+.md-typeset .tr-section + .tr-section { margin-top: 2.6rem; }
+.md-typeset h2.tr-h {
+  margin: 0 0 0.7rem; padding: 0; border: 0;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft);
+}
+/* Rubric page: topics. Buttons above the cards (radio buttons inside labels); the rules that hide the cards of
+   other topics are written into the page by hooks/rubriki.py. Without :has() all the cards stay visible. */
+.md-typeset .tr-temy { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: -0.4em 0 2.2rem; }
+.md-typeset .tr-tema {
+  display: inline-flex; align-items: baseline; gap: 0.45em; cursor: pointer; user-select: none;
+  font-size: 0.72rem; padding: 0.3em 0.8em; border: 1px solid var(--rule); border-radius: 3px; color: var(--ink);
+}
+.md-typeset .tr-tema input { position: absolute; width: 1px; height: 1px; margin: -1px; opacity: 0; pointer-events: none; }
+.md-typeset .tr-tema-n { color: var(--ink-soft); }
+.md-typeset .tr-tema:hover { border-color: var(--link); color: var(--link); }
+.md-typeset .tr-tema:has(input:checked) { border-color: var(--link); background: var(--link); color: #fff; }
+[data-md-color-scheme="slate"] .md-typeset .tr-tema:has(input:checked) { color: #12221d; }
+.md-typeset .tr-tema:has(input:checked) .tr-tema-n { color: inherit; opacity: 0.75; }
+.md-typeset .tr-tema:has(input:focus-visible) { outline: 2px solid var(--link); outline-offset: 2px; }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .tr-card { padding: 1.2rem 0; }
+  .md-typeset .tr-title { font-size: 1.15em; }
+  .md-typeset .tr-body > .tr-desc { font-size: 0.9em; }
+}
+
+/* ---------- Right-hand table of contents ---------- */
+.md-nav--secondary .md-nav__link { white-space: normal; }
+.md-nav__link--active, .md-nav__link:is(:focus, :hover) { color: var(--link); }
+
+/* ---------- Reading progress bar and "continue reading" note ---------- */
+.reading-progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 0;
+  background: var(--link); z-index: 10; transition: width .1s linear;
+}
+.resume-note {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: 1rem; z-index: 10;
+  background: #21201d; color: #fff; padding: .6rem 1rem; border-radius: 4px;
+  font-size: .75rem; line-height: 1.4; box-shadow: 0 2px 12px rgba(0,0,0,.25);
+}
+.resume-note a { color: #9fd6c4; margin-left: .3em; }
+@media (prefers-reduced-motion: reduce) { .reading-progress { transition: none; } }
+
+/* Arabic terms in the text */
+.md-typeset .term { font-style: italic; }
+
+/* no extra space inside quote boxes */
+.md-typeset blockquote > :first-child { margin-top: 0.35em; }
+.md-typeset blockquote > :last-child { margin-bottom: 0.35em; }
+.md-typeset blockquote:has(.ayah) > :first-child { margin-top: 0; }
+.md-typeset blockquote:has(.ayah) > :last-child { margin-bottom: 0; }
+
+/* ---------- Header: no logo, only the name ---------- */
+.md-header__button.md-logo,
+.md-nav__title .md-nav__button.md-logo { display: none; }
+.md-header__title { margin-left: 0.4rem; }
+@media screen and (min-width: 76.25em) { .md-header__title { margin-left: 1rem; } }
+
+/* ---------- ₿ in the site name: Bitcoin orange ---------- */
+.btc { color: #F7931A; }
+.md-header .site-name { color: inherit; text-decoration: none; }
+.md-header .site-name:hover { color: inherit; }
+
+/* ---------- Home page: introduction, rubrics, latest ---------- */
+/* rubric colours: translations — green, Austrian school — gold, Islamic economics — ink blue, Bitcoin — orange */
+[data-md-color-scheme="default"] { --c-tr: #1f5d4c; --c-aesh: #8a6a1f; --c-ie: #2c5878; --c-btc: #d9780a; }
+[data-md-color-scheme="slate"]   { --c-tr: #92cfba; --c-aesh: #d9b86a; --c-ie: #9cc3e0; --c-btc: #f7a54a; }
+
+/* one centred column, a little wider than an article */
+.md-content:has(.home) { max-width: 42rem; margin-inline: auto; }
+.md-typeset .home { font-size: 0.95rem; }
+
+.home-hero { padding: 2.2rem 0 0.4rem; }
+.md-typeset .home-kicker {
+  margin: 0 0 1.1rem; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft);
+}
+.md-typeset .home-kicker::before {
+  content: ""; display: inline-block; width: 1.6rem; height: 2px; margin: 0 0.7rem 0.22em 0;
+  background: #F7931A; vertical-align: middle;
+}
+.md-typeset .home-hero h1 { font-size: 2.5rem; line-height: 1.15; letter-spacing: -0.015em; margin: 0 0 1.1rem; }
+/* the kicker is the page's h1 (so the theme does not add a «Главная» heading) but looks like the kicker */
+.md-typeset .home-hero h1.home-kicker {
+  font-family: inherit; font-size: 0.68rem; font-weight: 400; line-height: 1.65; letter-spacing: 0.14em;
+  color: var(--ink); margin: 0 0 1.1rem;
+}
+.md-typeset .home-kicker .headerlink { display: none; }
+.md-typeset .home-lead { font-size: 1.2em; line-height: 1.55; margin: 0 0 1.1em; color: var(--ink); }
+.md-typeset .home-hero p { color: var(--ink); }
+/* one line under the kicker: what the site is about */
+.md-typeset .home-hero p.home-about { font-style: italic; font-size: 1.1em; color: var(--ink-soft); margin: 0 0 1.6rem; max-width: 34rem; }
+.md-typeset .home-links { margin-top: 1.6rem; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.md-typeset .home-links .md-button { margin: 0; font-size: 0.72rem; border-radius: 3px; }
+.md-typeset .home-links .md-button:not(.md-button--primary) { color: var(--ink); border-color: var(--rule); }
+.md-typeset .home-links .md-button:not(.md-button--primary):hover { background: var(--quote-bg); color: var(--ink); }
+
+/* small section headings */
+.md-typeset h2.home-h {
+  margin: 3rem 0 1rem; padding: 0; border: 0;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft);
+}
+
+/* rubrics: one line between the introduction and the latest texts, the same on phones and computers
+   (on phones — one under another, see «phones» below) */
+.home-rubrics { display: flex; flex-wrap: wrap; gap: 0 1.8rem; font-size: 0.85em; }
+.md-typeset .rubric {
+  display: flex; flex-direction: column; gap: 0.35rem; padding: 0.35rem 0;
+  color: var(--ink); text-decoration: none;
+}
+.md-typeset a.rubric:hover { color: var(--ink); }
+.md-typeset a.rubric:hover .rubric-name { color: var(--link); }
+.rubric-name { font-weight: 700; font-size: 1.05em; display: flex; align-items: center; gap: 0.55rem; }
+.rubric-name::before { content: ""; width: 0.55rem; height: 0.55rem; border-radius: 1px; background: var(--rc); flex: none; }
+.rubric-desc { font-size: 0.86em; line-height: 1.55; color: var(--ink-soft); flex: 1; }
+.rubric-meta { font-size: 0.74em; color: var(--rc); font-weight: 700; }
+.rubric.is-soon .rubric-meta { color: var(--ink-soft); font-weight: 400; font-style: italic; }
+/* rubrics without texts yet: quieter, with the word «скоро» after the name */
+.rubric.is-soon .rubric-name { color: var(--ink-soft); }
+.rubric.is-soon .rubric-name::before { opacity: 0.55; }
+.rubric-soon { font-size: 0.62em; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft);
+  border: 1px solid var(--rule); border-radius: 3px; padding: 0.15em 0.5em; margin-left: 0.15rem; }
+
+/* latest entries */
+.md-typeset .entry {
+  display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1.2rem;
+  padding: 1.1rem 0;
+}
+.entry-meta { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.74em; color: var(--ink-soft); padding-top: 0.25em; }
+.entry-tag { color: var(--rc); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.92em; }
+.md-typeset .entry-title { font-weight: 700; font-size: 1.12em; color: var(--ink); line-height: 1.35; }
+.md-typeset .entry-title:hover { color: var(--link); }
+.md-typeset .entry-body p { margin: 0.35em 0 0; font-size: 0.9em; color: var(--ink-soft); }
+
+/* «Последнее» (hooks/glavnaya.py): wide screens show all the entries; phones show the newest one, and the
+   line «Ещё N публикаций ↓» under it opens the others in place and, as «Свернуть ↑», folds them again.
+   No script: a checkbox (kept out of sight, still reachable from the keyboard) and its label. */
+.md-typeset .home-latest > .entry:first-child { padding-top: 0.2rem; }
+.home-more-toggle { position: absolute; width: 1px; height: 1px; margin: -1px; opacity: 0; pointer-events: none; }
+.md-typeset .home-more-btn { display: none; }
+.home-more-close { display: none; }
+
+/* phones */
+@media screen and (max-width: 44.9375em) {
+  .home-hero { padding-top: 0.8rem; }
+  .md-typeset .home-hero h1:not(.home-kicker) { font-size: 1.9rem; }
+  .md-typeset .home-lead { font-size: 1.1em; }
+  .md-typeset .entry { grid-template-columns: minmax(0, 1fr); gap: 0.35rem; }
+  .entry-meta { flex-direction: row; gap: 0.8rem; }
+  /* the first screen of a phone: introduction, rubrics, the newest text and «Ещё N публикаций» — all of it
+     fits an iPhone screen with the browser's bars shown (about 660 px high), so the spacing here is tight
+     and the newest text's description is cut to three lines */
+  .md-typeset .home-hero h1.home-kicker { margin-bottom: 0.7rem; }
+  .md-typeset .home-hero p.home-about { font-size: 1em; margin-bottom: 0.8rem; }
+  .home-rubrics { flex-direction: column; gap: 0; }
+  .md-typeset .rubric { padding: 0.22rem 0; }
+  .md-typeset h2.home-h { margin: 1.3rem 0 0.5rem; }
+  .md-typeset .home-latest > .entry:first-child { padding-bottom: 0.3rem; }
+  .md-typeset .home-latest > .entry:first-child .entry-body p:not(.entry-resume) {
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden;
+  }
+  .md-typeset .home-more-btn {
+    display: inline-block; padding: 0.45rem 0; font-size: 0.82em; color: var(--link); cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .home-more-toggle:focus-visible + .home-more-btn { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+  .home-more-list { display: none; }
+  .home-more-toggle:checked ~ .home-more-list { display: block; }
+  /* the list is open: the newest text's description in full */
+  .md-typeset .home-latest:has(.home-more-toggle:checked) > .entry:first-child .entry-body p { display: block; overflow: visible; }
+  .home-more-toggle:checked + .home-more-btn .home-more-open { display: none; }
+  .home-more-toggle:checked + .home-more-btn .home-more-close { display: inline; }
+}
+
+.md-typeset .home { padding-bottom: 2.5rem; }
+@media screen and (max-width: 44.9375em) { .md-typeset .home { padding-bottom: 0.6rem; } }
+
+/* ---------- Footer: light, with a thin rule instead of the dark band ---------- */
+[data-md-color-scheme] {
+  --md-footer-bg-color: var(--md-default-bg-color);
+  --md-footer-bg-color--dark: var(--md-default-bg-color);
+  --md-footer-fg-color: var(--ink-soft);
+  --md-footer-fg-color--light: var(--ink-soft);
+  --md-footer-fg-color--lighter: var(--ink-soft);
+}
+.md-footer-meta { border-top: 1px solid var(--rule); }
+/* home page: no lines at all — neither under the header nor above the footer */
+body:has(.md-content .home) .md-header { border-bottom: 0; }
+body:has(.md-content .home) .md-footer-meta { border-top: 0; }
+/* one line: ₿alqani · О сайте · @balqaniy в Telegram — in line with the text column */
+.md-footer-meta__inner { max-width: 37.6rem; padding: 0.6rem 0.8rem; }
+.md-copyright.site-footer { width: auto; margin: 0; padding: 0.4rem 0; overflow: hidden; font-size: 0.68rem; color: var(--ink-soft); }
+/* a dot before every link; the row is shifted left so that the dot of the first link in each line is cut off */
+.site-footer__in { display: flex; flex-wrap: wrap; gap: 0.2rem 0; margin-left: -1.4rem; }
+.site-footer__in > a { position: relative; padding-left: 1.4rem; }
+.site-footer__in > a::before { content: "·"; position: absolute; left: 0.58rem; color: var(--ink-soft); font-weight: 400; }
+.md-copyright.site-footer a { color: var(--ink-soft); }
+.md-copyright.site-footer a:hover { color: var(--link); }
+.md-copyright.site-footer .site-name { font-weight: 700; color: var(--ink); }
+
+/* ---------- Arabic text: Amiri (Khaled Hosny, OFL) — loaded only on pages that contain Arabic ---------- */
+@font-face { font-family: "Amiri"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("../fonts/amiri-arabic-400-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC; }
+@font-face { font-family: "Amiri"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("../fonts/amiri-arabic-700-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC; }
+.md-typeset [lang="ar"] { font-family: "Amiri", "Noto Naskh Arabic", "Geeza Pro", "Times New Roman", serif; font-style: normal; }
+
+/* ---------- Book copied from ibnu-musafir.com: «Учение о монотеизме» (tools/kniga_sync.py) ----------
+   Same meaning of each block as on the author's site, drawn in this site's colours. */
+.md-typeset .kn-meta { font-size: 0.78em; color: var(--ink-soft); margin: -0.2em 0 1.8em; }
+.md-typeset .kn-meta a { color: var(--ink-soft); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+.md-typeset .kn-meta a:hover { color: var(--link); }
+
+/* Arabic quote, and its Russian translation right under it — one shaded block */
+.md-typeset .kn-ar {
+  direction: rtl; text-align: right; font-size: 1.32em; line-height: 1.95;
+  background: var(--quote-bg); padding: 0.7rem 1.1rem; margin: 1.3em 0 0; border-radius: 3px 3px 0 0;
+}
+.md-typeset .kn-ar + .kn-ar { margin-top: 0; padding-top: 0; border-radius: 0; }
+.md-typeset .kn-tr {
+  background: var(--quote-bg); border-left: 3px solid var(--link);
+  padding: 0.55rem 1.1rem; margin: 1.3em 0;
+}
+.md-typeset .kn-ar + .kn-tr { margin-top: 0; border-radius: 0 0 3px 3px; }
+.md-typeset .kn-tr + .kn-tr { margin-top: -1.3em; padding-top: 0.15rem; }
+.md-typeset .kn-tr:has(+ .kn-tr) { padding-bottom: 0.15rem; }
+.md-typeset .kn-ar + .kn-tr, .md-typeset .kn-ar ~ .kn-tr { border-left-color: var(--link); }
+
+/* Qur'an verse: Arabic, translation and reference together, centred */
+.md-typeset .kn-ayah { background: var(--quote-bg); border-left: 3px solid var(--link); margin: 1.4em 0; padding: 0.9rem 1.2rem 0.8rem; text-align: center; }
+.md-typeset .kn-ayah .kn-ar, .md-typeset .kn-ayah .kn-tr { background: none; border: 0; padding: 0; margin: 0 0 0.4em; text-align: center; }
+.md-typeset .kn-ayah .kn-ar { color: var(--link); line-height: 1.8; }
+.md-typeset .kn-ayah .kn-src { margin: 0.2em 0 0; }
+.md-typeset .kn-src { font-size: 0.82em; color: var(--ink-soft); }
+.md-typeset .kn-cite { color: var(--link); }
+/* quotation in running text: hadith, words of the salaf («Краткое разъяснение значения ислама») */
+.md-typeset .kn-zitat { color: var(--c-ie); }
+
+/* quotation from another author */
+.md-typeset .kn-quote { border-left: 3px solid var(--rule); padding: 0.1em 0 0.1em 1.1rem; margin: 1.3em 0; color: var(--ink); }
+.md-typeset .kn-quote .kn-tr { background: none; border: 0; padding: 0; margin: 0.6em 0; }
+
+/* lists and the index of authors */
+.md-typeset ul.kn-list { list-style: disc; }
+.md-typeset .kn-authors { list-style: none; margin-left: 0; padding-left: 0; }
+.md-typeset .kn-authors li { display: flex; gap: 1rem; align-items: baseline; margin: 0 0 0.35em; }
+.md-typeset .kn-a-date { flex: none; min-width: 5.2rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+
+/* closing formulas */
+.md-typeset .kn-formula { direction: rtl; text-align: center; background: var(--quote-bg); padding: 0.9rem 1.2rem; margin: 1.6em 0; font-size: 1.25em; }
+.md-typeset .kn-formula p { margin: 0.2em 0; }
+.md-typeset .kn-center { text-align: center; }
+
+/* honorifics after names, as Arabic words (ﷺ is a sign drawn by the Salawat font) */
+.md-typeset .kn-ez { font-size: 1.2em; line-height: 1; white-space: nowrap; }
+
+/* footnotes */
+.md-typeset .kn-fnref { font-size: 0.72em; line-height: 0; }
+.md-typeset .kn-fnref a { text-decoration: none; }
+.md-typeset .kn-fn { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--rule); font-size: 0.8em; color: var(--ink-soft); }
+.md-typeset .kn-fn-title { font-weight: 700; color: var(--ink); margin: 0 0 0.8em; }
+.md-typeset .kn-fn ol { margin-left: 1.6em; }
+.md-typeset .kn-fn li { margin: 0 0 0.6em; scroll-margin-top: 4rem; }
+.md-typeset .kn-fn li p { margin: 0 0 0.5em; }
+.md-typeset .kn-fn li:target { color: var(--ink); }
+.md-typeset .kn-fnback { text-decoration: none; margin-left: 0.2em; }
+
+/* previous / contents / next */
+.md-typeset .kn-pager {
+  display: grid; grid-template-columns: 1fr auto 1fr; gap: 1rem; align-items: start;
+  margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 0.8em; line-height: 1.45;
+}
+.md-typeset .kn-pager a { color: var(--ink-soft); }
+.md-typeset .kn-pager a:hover { color: var(--link); }
+.md-typeset .kn-next { text-align: right; }
+.md-typeset .kn-toc-link { white-space: nowrap; }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .kn-pager { grid-template-columns: 1fr 1fr; }
+  .md-typeset .kn-toc-link { grid-column: 1 / -1; grid-row: 1; text-align: center; }
+}
+
+/* the book's own page: author, dates, buttons, contents (no cover image) */
+.md-typeset .kn-subtitle { font-size: 1.05em; color: var(--ink-soft); margin: -0.3em 0 1.6em; }
+.md-typeset .kn-book { margin: 0 0 1.4em; }
+.md-typeset .kn-book-info p { margin: 0 0 0.35em; }
+/* label and value side by side: a long value wraps under its own first word, not under the label */
+.md-typeset .kn-line { display: flex; align-items: baseline; column-gap: 0.25em; }
+.md-typeset .kn-label { flex: none; min-width: 5.5em; color: var(--ink-soft); font-size: 0.85em; }
+.md-typeset .kn-line > :not(.kn-label) { min-width: 0; }
+.md-typeset .kn-dates { font-size: 0.85em; color: var(--ink-soft); }
+.md-typeset .kn-buttons { margin-top: 1em !important; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.md-typeset .kn-buttons .md-button { margin: 0; border-radius: 3px; }
+.md-typeset .kn-buttons .md-button:not(.md-button--primary) { color: var(--ink); border-color: var(--rule); }
+.md-typeset .kn-note { font-size: 0.82em; color: var(--ink-soft); border-left: 3px solid var(--rule); padding-left: 0.9rem; }
+.md-typeset .kn-contents > ul > li { margin-bottom: 0.5em; }
+.md-typeset .kn-contents > ul > li > a { font-weight: 700; }
+.md-typeset .kn-contents ul ul { margin-top: 0.3em; }
+.md-typeset .kn-contents ul ul li { margin-bottom: 0.15em; }
+
+/* ---------- Columns: the text in the middle, «На этой странице» on the right ----------
+   On wide screens the left-hand site menu is not a column: it is a panel that slides out when the tab
+   «Меню» on the left edge is pressed (section «Menu panel» below). On phones and tablets it is in ☰.
+   The right-hand column appears only where a page has 3 headings or more (hooks/layout.py). */
+@media screen and (min-width: 76.25em) {
+  .md-content { margin-inline: auto; }
+  .md-content > .md-content__inner { margin-left: 1.2rem; margin-right: 1.2rem; }
+  /* an empty column on the left as wide as the right one, so the text stays in the middle of the page */
+  .md-main__inner:has(> .md-sidebar--secondary:not([hidden]))::before { content: ""; flex: 0 0 12.1rem; }
+}
+
+/* Small laptops and tablets held sideways (960–1220 px): the text column — with «На этой странице» next to
+   it, where a page has one — stands in the middle of the window, not at its left edge */
+@media screen and (min-width: 60em) and (max-width: 76.234375em) {
+  .md-main__inner { justify-content: center; }
+}
+
+/* «На этой странице»: quiet, sub-items open only for the section being read */
+.md-sidebar--secondary .md-nav__title {
+  font-size: 0.6rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft);
+}
+.md-sidebar--secondary .md-nav__link { color: var(--ink-soft); }
+.md-sidebar--secondary .md-nav__link:hover,
+.md-sidebar--secondary .md-nav__link--active { color: var(--link); }
+.md-sidebar--secondary .md-nav--secondary > .md-nav__list { border-left: 1px solid var(--rule); padding-left: 0.6rem; }
+.md-sidebar--secondary .md-nav__item > .md-nav { display: none; }
+.md-sidebar--secondary .md-nav__item:has(.md-nav__link--active) > .md-nav { display: block; }
+
+/* «На этой странице», chapters that open (pages with `toc_collapse: true`, overrides/main.html):
+   only the chapters (## headings) are listed; the chapter name leads to the chapter, the arrow to its right
+   (a separate button, docs/assets/js/reading.js) shows or hides the names under it.
+   Nothing opens by itself while reading; the chapter being read is coloured. */
+html.toc-collapse .md-nav--secondary > .md-nav__list > .md-nav__item > .md-nav { display: none; }
+html.toc-collapse .md-nav--secondary > .md-nav__list > .md-nav__item.toc-open > .md-nav { display: block; }
+html.toc-collapse .md-nav--secondary > .md-nav__list > .md-nav__item.toc-folding { display: flex; flex-wrap: wrap; align-items: stretch; }
+html.toc-collapse .md-nav--secondary > .md-nav__list > .md-nav__item.toc-folding > .md-nav__link { flex: 1 1 0; min-width: 0; }
+html.toc-collapse .md-nav--secondary > .md-nav__list > .md-nav__item.toc-folding > .md-nav { flex: 0 0 100%; }
+.toc-toggle {
+  flex: 0 0 auto; display: flex; justify-content: flex-end; align-items: flex-start;
+  min-width: 1.8rem; margin: 0.625em 0 0; padding: 0; border: 0; background: none; cursor: pointer;
+  font: inherit; color: var(--ink-soft); -webkit-tap-highlight-color: transparent;
+}
+.toc-toggle:hover, .toc-toggle:focus-visible { color: var(--link); }
+.toc-toggle::after {
+  content: ""; flex: 0 0 auto; width: 0.9rem; height: 0.9rem; margin-top: 0.1em;
+  background-color: currentcolor; transition: transform 0.15s;
+  -webkit-mask: var(--md-nav-icon--next) center / contain no-repeat; mask: var(--md-nav-icon--next) center / contain no-repeat;
+}
+.toc-open > .toc-toggle::after { transform: rotate(90deg); }
+/* in the menu panel (phones, and wide screens — see «Menu panel on wide screens») the rows have padding:
+   the arrow gets the same, and the whole right edge of the row is the arrow's to press */
+.md-nav--primary .toc-toggle { margin-top: 0; padding: 0.6rem 0.8rem 0.6rem 0.6rem; }
+.md-nav--primary .md-nav__item.toc-folding > .md-nav__link { padding-right: 0; }
+html.toc-collapse .md-sidebar--secondary .md-nav__item:has(.md-nav__link--active) > .md-nav__link { color: var(--link); }
+
+/* path above the title */
+.md-path { margin-bottom: 0.2rem; }
+.md-path__link { color: var(--ink-soft); }
+.md-path__link:hover { color: var(--link); }
+
+/* home page on phones: no ☰ menu button — the page itself leads to every section */
+body:has(.md-content .home) .md-header label.md-header__button[for="__drawer"] { display: none; }
+
+/* ---------- Header: the site name stays while reading (a click to the home page from anywhere) ----------
+   The theme swaps it for the page title when the page is scrolled; here it never goes away. */
+.md-header__title .md-header__topic:first-child,
+.md-header__title--active .md-header__topic:first-child { opacity: 1; pointer-events: auto; transform: none; z-index: 0; }
+.md-header__title .md-header__topic + .md-header__topic { display: none; }
+
+/* links to the previous / next part at the end of a text (overrides/partials/pager.html) — like the book's ones */
+.md-typeset .site-pager { grid-template-columns: 1fr 1fr; }
+
+/* ---------- Menu panel on wide screens ----------
+   The theme's phone menu, used on wide screens too: it slides out from the left and opens at the level
+   of the current text (parts of this article / chapters of this section of the book); the arrow at the top
+   goes one level up — to other articles, the rubric, the home page. Rules copied from Material 9.7
+   (its phone styles) and made a little wider; plus a few lines that undo its wide-screen menu style. */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary {
+    position: fixed; top: 0; left: -16rem; width: 16rem; height: 100%; padding: 0; z-index: 5;
+    background-color: var(--md-default-bg-color); display: block; align-self: auto;
+    transform: translateX(0); transition: transform .25s cubic-bezier(.4,0,.2,1), box-shadow .25s;
+  }
+  [data-md-toggle=drawer]:checked ~ .md-container .md-sidebar--primary { box-shadow: var(--md-shadow-z3); transform: translateX(16rem); }
+  .md-sidebar--primary .md-sidebar__scrollwrap { position: absolute; top: 0; right: 0; bottom: 0; left: 0; margin: 0; overflow: hidden; height: auto !important; scroll-snap-type: none; }
+  .md-overlay { background-color: #0000008a; height: 0; width: 0; opacity: 0; position: fixed; top: 0; z-index: 5;
+    transition: width 0ms .25s, height 0ms .25s, opacity .25s; }
+  [data-md-toggle=drawer]:checked ~ .md-overlay { height: 100%; width: 100%; opacity: 1; transition: width 0ms, height 0ms, opacity .25s; }
+
+  .md-nav--primary, .md-nav--primary .md-nav {
+    background-color: var(--md-default-bg-color); display: flex; flex-direction: column;
+    position: absolute; top: 0; right: 0; left: 0; height: 100%; z-index: 1;
+  }
+  .md-nav--primary .md-nav__item, .md-nav--primary .md-nav__title { font-size: .8rem; line-height: 1.5; }
+  .md-nav--primary .md-nav__title {
+    background-color: var(--md-default-fg-color--lightest); color: var(--md-default-fg-color--light); cursor: pointer;
+    min-height: 5.6rem; height: auto; line-height: 1.35; padding: 2.9rem .8rem .7rem; position: relative; white-space: normal; box-shadow: none;
+  }
+  .md-nav--primary .md-nav__title[for=__drawer] { line-height: 2.4rem; padding-top: 3rem; padding-bottom: .2rem; }
+  .md-nav--primary .md-nav__title .md-nav__icon { display: block; height: 1.2rem; width: 1.2rem; margin: .2rem; position: absolute; top: .4rem; left: .4rem; }
+  .md-nav--primary .md-nav__title .md-nav__icon:after {
+    background-color: currentcolor; content: ""; display: block; height: 100%; width: 100%;
+    -webkit-mask: var(--md-nav-icon--prev) center / contain no-repeat; mask: var(--md-nav-icon--prev) center / contain no-repeat;
+  }
+  .md-nav--primary .md-nav__title ~ .md-nav__list {
+    background-color: var(--md-default-bg-color); box-shadow: 0 .05rem 0 var(--md-default-fg-color--lightest) inset;
+    overflow-y: auto; scroll-snap-type: y mandatory;
+  }
+  .md-nav--primary .md-nav__title ~ .md-nav__list > :first-child { border-top: 0; }
+  .md-nav--primary .md-nav__title[for=__drawer] { background-color: var(--md-primary-fg-color); color: var(--md-primary-bg-color); font-weight: 700; }
+  .md-nav--primary .md-nav__list { flex: 1; padding: 0; }
+  .md-nav--primary .md-nav__item { border-top: .05rem solid var(--md-default-fg-color--lightest); }
+  .md-nav--primary .md-nav__item > .md-nav__link { margin-right: 0; }
+  .md-nav--primary .md-nav__item--active > .md-nav__link { color: var(--md-typeset-a-color); }
+  .md-nav--primary .md-nav__link { margin-top: 0; padding: .6rem .8rem; }
+  .md-nav--primary .md-nav__link > .md-nav__link { padding: 0; }
+  .md-nav--primary .md-nav__link .md-nav__icon { font-size: 1.2rem; height: 1.2rem; width: 1.2rem; margin-right: -.2rem; border-radius: 0; }
+  .md-nav--primary .md-nav__link .md-nav__icon:hover { background: none; }
+  .md-nav--primary .md-nav__link .md-nav__icon:after {
+    background-color: currentcolor; content: ""; display: block; height: 100%; width: 100%; border-radius: 0;
+    -webkit-mask: var(--md-nav-icon--next) center / contain no-repeat; mask: var(--md-nav-icon--next) center / contain no-repeat;
+  }
+  .md-nav__item--nested .md-nav__toggle:checked ~ .md-nav__link .md-nav__icon:after { transform: none; }
+  .md-nav__item--nested > .md-nav > .md-nav__title { display: block; }
+  .md-nav__toggle ~ .md-nav {
+    display: flex; visibility: visible; grid-template-rows: none; opacity: 0; transform: translateX(100%);
+    transition: transform .25s cubic-bezier(.8,0,.6,1), opacity 125ms 50ms;
+  }
+  .md-nav__toggle:checked ~ .md-nav { opacity: 1; transform: translateX(0); transition: transform .25s cubic-bezier(.4,0,.2,1), opacity 125ms 125ms; }
+
+  /* the menu opens with ☰ in the header, as on phones (the theme hides the button on wide screens) */
+  .md-header label.md-header__button[for="__drawer"] { display: inline-block; }
+}
+
+/* ---------- Phones and tablets ---------- */
+@media screen and (max-width: 59.984375em) {
+  /* less empty space between the header and the text */
+  .md-main__inner { margin-top: 0.6rem; }
+  .md-path { padding-top: 0.4rem; }
+  .md-content__inner { padding-top: 0.2rem; }
+  .md-content__inner::before { height: 0; }
+  .home-hero { padding-top: 0.4rem; }
+  /* the last item of the path is the page itself (its title is right below): not shown */
+  .md-path__list .md-path__item--self { display: none; }
+}
+
+/* phones: the page does not spring back at its top and bottom (iPhone's elastic bounce, Android's stretch) */
+html, body { overscroll-behavior-y: none; }
+
+/* touch screens: the «#» link after a heading is invisible there but still takes a line */
+@media (hover: none) {
+  .md-typeset .headerlink { display: none; }
+}
+
+/* Link to a section (hooks/prevyu.py, reading.js): the «#» after a section heading is a small link icon,
+   always visible, on phones too; pressing it copies the section's own address. The icon is drawn by a mask
+   in the colour of secondary text; the «#» itself is hidden. */
+.md-typeset .headerlink.share-link {
+  display: inline-block; opacity: 1;
+  width: 1.15em; height: 1.15em; margin-left: .2em; vertical-align: -0.2em;
+  overflow: hidden; text-indent: 2em; white-space: nowrap;
+  background-color: var(--md-default-fg-color--lighter);
+  -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1M8 13h8v-2H8zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5"/></svg>') center / .8em no-repeat;
+          mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1M8 13h8v-2H8zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5"/></svg>') center / .8em no-repeat;
+  touch-action: manipulation;         /* a phone acts on the first press, without waiting for a second */
+  -webkit-tap-highlight-color: transparent;
+}
+/* the colour changes under the mouse only on a computer: on iPhone a change on hover can make the first
+   press count as «hover» and only the second as a press */
+@media (hover: hover) {
+  .md-typeset .headerlink.share-link:hover { background-color: var(--md-accent-fg-color); }
+}
+.md-typeset .headerlink.share-link:focus-visible { background-color: var(--md-accent-fg-color); }
+
+/* ---------- Telegram's browser on iPhone: nothing shows through above the header ----------
+   Telegram draws the page also above its window, under its see-through top bar, so text scrolled past
+   the top showed above our header. A ::before on the header does not help there (WebKit cuts fixed and
+   sticky elements at the window's edge). .top-fill (overrides/main.html) is an ordinary element of the
+   page, as tall as the page, in the page colour; a scroll-linked animation keeps its lower edge just
+   under the header, so it always covers everything above the window.
+   Only on iPhone and iPad (-webkit-touch-callout exists only there): the sheet's position is worked out
+   from the height of the window, and a browser that reports that height differently moves its lower edge
+   down over the text. Yandex Browser on Android did so (04.12.2026): a reader in Russia saw large blank
+   areas in place of the text. Elsewhere, and in browsers without scroll-linked animations, it is not shown. */
+.top-fill { display: none; }
+@supports (animation-timeline: scroll()) and (-webkit-touch-callout: none) {
+  .top-fill {
+    display: block; position: absolute; left: 0; right: 0; top: calc(-100% + 2.4rem); height: 100%;
+    background-color: var(--paper); z-index: 3; pointer-events: none;
+    animation: top-fill-follow linear both; animation-timeline: scroll(root block);
+  }
+  @keyframes top-fill-follow {
+    from { transform: translateY(0); }
+    to { transform: translateY(calc(100% - 100vh)); }
+  }
+  @supports (height: 100dvh) {
+    @keyframes top-fill-follow {
+      from { transform: translateY(0); }
+      to { transform: translateY(calc(100% - 100dvh)); }
+    }
+  }
+}
+@media print { .top-fill { display: none !important; } }
+
+/* ---------- Footnote shown in place ----------
+   Pressing a footnote number opens its text in a small box next to the number (reading.js);
+   on phones the box lies at the bottom of the screen. The list of footnotes at the end stays. */
+.fn-pop {
+  position: absolute; z-index: 5; box-sizing: border-box; width: min(26rem, calc(100vw - 1.6rem)); max-height: 60vh; overflow-y: auto;
+  background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: 4px;
+  box-shadow: 0 4px 24px rgba(0,0,0,.18); padding: 0.8rem 2.2rem 0.8rem 1rem;
+  font-size: 0.72rem; line-height: 1.55; overscroll-behavior: contain;
+}
+.fn-pop p { margin: 0 0 0.6em; }
+.fn-pop p:last-child { margin-bottom: 0; }
+.fn-pop a { color: var(--link); }
+.fn-pop .kn-fnback { display: none; }
+.fn-pop__num { font-weight: 700; color: var(--ink-soft); margin-right: 0.35em; }
+.fn-pop__close {
+  position: absolute; top: 0.3rem; right: 0.35rem; width: 1.6rem; height: 1.6rem; border: 0; background: none; cursor: pointer;
+  color: var(--ink-soft); font: 400 1.1rem/1 var(--md-text-font-family);
+}
+.fn-pop__close:hover { color: var(--ink); }
+.md-typeset .kn-fnref a.is-open { background: var(--quote-bg); border-radius: 2px; }
+@media screen and (max-width: 44.9375em) {
+  .fn-pop {
+    position: fixed; left: 0; right: 0; bottom: 0; top: auto !important; width: auto; max-height: 55vh;
+    border-width: 1px 0 0; border-radius: 0; padding: 1rem 2.6rem calc(1rem + env(safe-area-inset-bottom)) 1rem;
+    font-size: 0.75rem; box-shadow: 0 -4px 24px rgba(0,0,0,.2);
+  }
+}
+
+/* ---------- Word hints (hooks/podskazki.py, reading.js) ----------
+   A word from «Словарь» in an article: a dotted line under it; pressing it shows the definition in the same
+   box as a footnote. cursor: pointer is needed on iPhone — without it a press on plain text is not a click. */
+.md-typeset .tip {
+  text-decoration: underline dotted; -webkit-text-decoration: underline dotted;
+  text-decoration-color: var(--ink-soft); -webkit-text-decoration-color: var(--ink-soft);
+  text-decoration-thickness: 1px; text-underline-offset: 0.24em;
+  cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+}
+.md-typeset .tip.is-open { background: var(--quote-bg); border-radius: 2px; }
+.md-typeset .tip:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+@media (hover: hover) { .md-typeset .tip:hover { background: var(--quote-bg); border-radius: 2px; } }
+.fn-pop--tip strong { color: var(--ink); }
+.fn-pop .tip-more { margin-top: 0.6em; font-size: 0.95em; }
+@media print { .md-typeset .tip { text-decoration: none; } }
+
+/* ---------- Book: place in the book and the next chapter right after the text (hooks/kniga_nav.py) ---------- */
+.md-typeset .kn-after {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.4rem 1.5rem;
+  margin: 2.6rem 0 0; font-size: 0.8em; line-height: 1.45; color: var(--ink-soft);
+}
+.md-typeset .kn-after-next { font-weight: 700; margin-left: auto; text-align: right; }
+
+/* «Продолжить» — the chapter the reader stopped at (reading.js): on the book's first page and on the home page */
+.md-typeset .entry-body p.entry-resume { font-size: 0.85em; }
+.md-typeset .kn-buttons .kn-resume { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ---------- «Читайте также» at the end of a text (overrides/partials/dalshe.html) ---------- */
+.md-typeset .dalshe { margin: 3rem 0 0; padding-top: 1.2rem; border-top: 1px solid var(--rule); }
+.md-typeset .site-pager + .dalshe { margin-top: 1.4rem; }
+.md-typeset .dalshe-h {
+  margin: 0 0 0.7rem; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft);
+}
+.md-typeset .dalshe ul { list-style: none; margin: 0; padding: 0; }
+.md-typeset .dalshe ul li { margin: 0 0 0.45rem; }
+.md-typeset .dalshe li a { font-weight: 700; color: var(--ink); line-height: 1.4; }
+.md-typeset .dalshe li a:hover { color: var(--link); }
+.md-typeset .dalshe-all { margin: 0.9rem 0 0; font-size: 0.82em; }
+
+/* ---------- «Словарь» (docs/slovar.md): one alphabetical list, a word and its short definition ---------- */
+.md-typeset .slovar > p { margin: 0 0 0.85em; scroll-margin-top: 4rem; }
+.md-typeset .slovar > p > strong:first-child { scroll-margin-top: 4rem; }
+.md-typeset .slovar > p:has(> strong:target) { background: var(--quote-bg); box-shadow: 0 0 0 0.35rem var(--quote-bg); border-radius: 2px; }
+.md-typeset .slovar .sl-more { display: block; margin-top: 0.15em; font-size: 0.82em; color: var(--ink-soft); }
+
+/* ---------- «Страница не найдена» (overrides/404.html): the home page and the rubrics ---------- */
+.md-typeset ul.nf-links { list-style: none; margin: 0; padding: 0; }
+.md-typeset ul.nf-links li { margin: 0 0 0.5rem; }
+.md-typeset ul.nf-links a { font-weight: 700; color: var(--ink); }
+.md-typeset ul.nf-links a:hover { color: var(--link); }
+
+/* ---------- «Нашли неточность» at the end of every text ---------- */
+.md-typeset .feedback { margin: 2.2rem 0 0; font-size: 0.78em; color: var(--ink-soft); }
+
+/* ---------- Phones: path and text size ---------- */
+.md-path-up { display: none; }
+@media screen and (max-width: 59.984375em) {
+  /* instead of the whole path (it does not fit and was cut off) — one link, one level up */
+  .md-path .md-path__list { display: none; }
+  .md-path-up { display: inline-block; margin: 0 0.8rem; padding: 0.2rem 0; font-size: 0.7rem; color: var(--ink-soft); }
+  .md-path-up:hover { color: var(--link); }
+}
+@media screen and (max-width: 44.9375em) {
+  /* more words in a line: 16 px instead of 18 px */
+  .md-typeset { font-size: 0.8rem; }
+  .md-typeset .home { font-size: 0.9rem; }
+}
+
+/* ---------- Book contents: no bullets; the chapters under a section open when the arrow is pressed (reading.js) ---------- */
+.md-typeset .kn-contents ul { list-style: none; margin-left: 0; padding-left: 0; }
+.md-typeset .kn-contents ul li { margin-left: 0; }
+.md-typeset .kn-contents > ul > li { position: relative; padding-left: 1.5rem; margin-bottom: 0.55em; }
+.md-typeset .kn-contents ul ul { margin: 0.35em 0 0.7em; padding-left: 0; }
+.md-typeset .kn-contents ul ul li { margin-bottom: 0.3em; font-size: 0.93em; line-height: 1.45; }
+.md-typeset .kn-contents ul ul a { color: var(--ink); }
+.md-typeset .kn-contents ul ul a:hover { color: var(--link); }
+.kn-toggle {
+  position: absolute; left: -0.25rem; top: 0.05em; width: 1.5rem; height: 1.5rem; padding: 0; border: 0; background: none; cursor: pointer; color: var(--ink-soft);
+}
+.kn-toggle::before {
+  content: ""; display: block; width: 1rem; height: 1rem; margin: auto; background-color: currentcolor; transition: transform 0.15s;
+  -webkit-mask: var(--md-nav-icon--next) center / contain no-repeat; mask: var(--md-nav-icon--next) center / contain no-repeat;
+}
+.kn-toggle:hover { color: var(--link); }
+.kn-contents li.is-open > .kn-toggle::before { transform: rotate(90deg); }
+.kn-contents.is-folding li:not(.is-open) > ul { display: none; }
+.md-typeset .kn-contents-all { margin: -0.4em 0 1.2em; font-size: 0.78em; }
+.md-typeset .kn-contents-all button { padding: 0; border: 0; background: none; cursor: pointer; font: inherit; color: var(--ink-soft); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+.md-typeset .kn-contents-all button:hover { color: var(--link); }
+
+/* ---------- List dots: one and the same dot on the whole site (decision of the user 06.12.2026) ----------
+   Every bulleted list (Markdown «- …», <ul>) and the contents of a book without sections
+   get the same dot: the sign «•», colour var(--ink-soft), normal weight even in bold text, the size of the text.
+   No other markers (disc, circle, square, «–»): a new list with its own dot takes these values.
+   Not in the book «Учение о монотеизме» (its lists are ul.kn-list, see above): the user decided to leave it as it is.
+   :where() keeps the weight of the selector low, so lists with «list-style: none» stay without a dot. */
+.md-typeset ul:where(:not(.kn-list)) { list-style-type: "•\00a0\00a0"; }
+.md-typeset ul:where(:not(.kn-list)) > li::marker { color: var(--ink-soft); font-weight: 400; }
+/* contents without sections (a flat list of chapters): the same dot in the empty space to the left of each chapter */
+.md-typeset .kn-contents:not(:has(ul ul)) > ul > li::before {
+  content: "•"; position: absolute; left: 0.35rem; top: 0; color: var(--ink-soft); font-weight: 400;
+}
