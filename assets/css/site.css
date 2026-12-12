@@ -1,0 +1,1302 @@
+/* ---------- Typefaces (decision of the user 07.12.2026: a book publisher's pair, all files on the site itself,
+   no requests to Google) ----------
+   Source Serif 4 (Adobe, OFL) — the text of articles and books, headings, the wordmark «₿alqani»;
+   Inter (Rasmus Andersson, OFL) — the interface: header, rubrics, «Содержание», search, buttons, labels;
+   IBM Plex Mono (IBM, OFL) — dates, volume and reading time, format labels (PDF, EPUB), the blockchain mark;
+   Amiri — Arabic (section «Arabic text» below); Salawat — the sign ﷺ.
+   Variable files (one per script and style) for Source Serif 4 and Inter, Plex Mono in 400 and 500. Only the
+   scripts a page uses are loaded (unicode-range). Merriweather is no longer loaded by the site: its files stay for
+   the titles on the link previews (sborka/prevyu.py); Golos Text and the cut-down Merriweather of the wordmark are
+   gone — PDF, EPUB and previews draw «₿alqani» in Source Serif 4 too. */
+@font-face { font-family: "Source Serif 4"; font-style: normal; font-display: swap; font-weight: 200 900;
+  src: url("../fonts/source-serif-4-cyrillic-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F; }
+@font-face { font-family: "Source Serif 4"; font-style: normal; font-display: swap; font-weight: 200 900;
+  src: url("../fonts/source-serif-4-cyrillic-wght-normal.woff2") format("woff2");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: "Source Serif 4"; font-style: normal; font-display: swap; font-weight: 200 900;
+  src: url("../fonts/source-serif-4-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Source Serif 4"; font-style: normal; font-display: swap; font-weight: 200 900;
+  src: url("../fonts/source-serif-4-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Source Serif 4"; font-style: italic; font-display: swap; font-weight: 200 900;
+  src: url("../fonts/source-serif-4-cyrillic-ext-wght-italic.woff2") format("woff2");
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F; }
+@font-face { font-family: "Source Serif 4"; font-style: italic; font-display: swap; font-weight: 200 900;
+  src: url("../fonts/source-serif-4-cyrillic-wght-italic.woff2") format("woff2");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: "Source Serif 4"; font-style: italic; font-display: swap; font-weight: 200 900;
+  src: url("../fonts/source-serif-4-latin-ext-wght-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Source Serif 4"; font-style: italic; font-display: swap; font-weight: 200 900;
+  src: url("../fonts/source-serif-4-latin-wght-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Inter"; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url("../fonts/inter-cyrillic-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F; }
+@font-face { font-family: "Inter"; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url("../fonts/inter-cyrillic-wght-normal.woff2") format("woff2");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: "Inter"; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url("../fonts/inter-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Inter"; font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-display: swap; font-weight: 400;
+  src: url("../fonts/ibm-plex-mono-cyrillic-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-display: swap; font-weight: 400;
+  src: url("../fonts/ibm-plex-mono-cyrillic-400-normal.woff2") format("woff2");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-display: swap; font-weight: 400;
+  src: url("../fonts/ibm-plex-mono-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-display: swap; font-weight: 400;
+  src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-display: swap; font-weight: 500;
+  src: url("../fonts/ibm-plex-mono-cyrillic-ext-500-normal.woff2") format("woff2");
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-display: swap; font-weight: 500;
+  src: url("../fonts/ibm-plex-mono-cyrillic-500-normal.woff2") format("woff2");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-display: swap; font-weight: 500;
+  src: url("../fonts/ibm-plex-mono-latin-ext-500-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-display: swap; font-weight: 500;
+  src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Salawat"; src: url("../fonts/salawat.woff2") format("woff2"); unicode-range: U+FDFA; }
+
+:root {
+  --md-text-font: "Salawat", "Source Serif 4";
+  --sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+/* ---------- The interface in Inter, the service labels in IBM Plex Mono ----------
+   Inter: the header (rubrics, page title, search), the footer, the theme's navigation, buttons, the previous /
+   next links, the topic buttons on a rubric page. The wordmark keeps its own face (.site-name).
+   Plex Mono: dates, volume and reading time, PDF / EPUB labels, «✓ Заверено в блокчейне биткойна». */
+.md-header, .md-footer, .md-search, .md-search-result, .md-nav, .md-sidebar, .md-tooltip, .md-tooltip2, .md-typeset .md-button,
+.md-typeset :is(.kn-pager, .site-pager), .md-typeset .tr-tema { font-family: var(--sans); }
+.md-typeset :is(.entry-date, .home-kniga-meta, .tr-obyom, .kn-dates, p.reading-time, .zaver) { font-family: var(--mono); font-weight: 400; }
+/* the dots between the parts of a meta line stay in Inter, also before a date or a volume in Plex Mono */
+.md-typeset .home-kniga-obyom > * + *::before, .md-typeset .tr-meta > * + *::before { font-family: var(--sans); }
+
+/* ---------- Colours ----------
+   «Book paper + aged copper» (decision of the user 07.12.2026; before — green links). Contrast:
+   light — ink 16:1, secondary text 5.4:1 (5.0:1 on the shaded surface), copper links 5.5:1;
+   dark — ink 14:1, secondary text 5.5:1, copper links 6.6:1. All above the 4.5:1 norm for small text.
+   --ink-subtle (3:1) is for lines and scrollbars only, never for text.
+   The theme's palette is `custom` (mkdocs.yml): every colour comes from here, nothing from Material's own palettes.
+   --md-primary-fg-color stays the colour of the paper: it is the header's background (the site has no Material
+   sidebar or tabs whose active items would need it). */
+[data-md-color-scheme="default"],
+[data-md-color-scheme="default"][data-md-color-primary] {
+  --ink: #1c1b19;
+  --ink-soft: #6b665c;
+  --ink-subtle: #969084;
+  --rule: #e3ddd1;
+  --link: #9a5220;
+  --link-hover: #7d4016;
+  --link-soft: rgba(154, 82, 32, 0.10);
+  --quote-bg: #f2efe8;
+  --paper: #faf8f4;
+  --card-bg: var(--quote-bg);   /* books on a rubric page: a shaded sheet on the page */
+  --md-default-bg-color: var(--paper);
+  --md-default-bg-color--light: rgba(250, 248, 244, 0.7);
+  --md-default-bg-color--lighter: rgba(250, 248, 244, 0.3);
+  --md-default-bg-color--lightest: rgba(250, 248, 244, 0.12);
+  --md-default-fg-color: var(--ink);
+  --md-default-fg-color--light: var(--ink-soft);
+  --md-default-fg-color--lighter: var(--ink-subtle);
+  --md-default-fg-color--lightest: var(--rule);
+  --md-code-bg-color: var(--quote-bg);
+  --md-code-fg-color: var(--ink);
+  --md-typeset-color: var(--ink);
+  --md-typeset-a-color: var(--link);
+  --md-accent-fg-color: var(--link-hover);
+  --md-accent-fg-color--transparent: var(--link-soft);
+  --md-accent-bg-color: var(--paper);
+  --md-accent-bg-color--light: rgba(250, 248, 244, 0.7);
+  /* found words on the page after a search (search.highlight): a copper wash, not the theme's yellow (07.12.2026) */
+  --md-typeset-mark-color: rgba(154, 82, 32, 0.16);
+  --md-primary-fg-color: var(--paper);
+  --md-primary-fg-color--light: var(--quote-bg);
+  --md-primary-fg-color--dark: var(--rule);
+  --md-primary-bg-color: var(--ink);
+  --md-primary-bg-color--light: var(--ink-soft);
+}
+[data-md-color-scheme="slate"],
+[data-md-color-scheme="slate"][data-md-color-primary] {
+  --ink: #e2dfd7;
+  --ink-soft: #918c82;
+  --ink-subtle: #666159;
+  --rule: #2e2c28;
+  --link: #d48a4b;
+  --link-hover: #e3a066;
+  --link-soft: rgba(212, 138, 75, 0.14);
+  --quote-bg: #1d1c1a;
+  --paper: #141413;
+  --card-bg: var(--quote-bg);
+  --md-default-bg-color: var(--paper);
+  --md-default-bg-color--light: rgba(20, 20, 19, 0.54);
+  --md-default-bg-color--lighter: rgba(20, 20, 19, 0.26);
+  --md-default-bg-color--lightest: rgba(20, 20, 19, 0.07);
+  --md-default-fg-color: var(--ink);
+  --md-default-fg-color--light: var(--ink-soft);
+  --md-default-fg-color--lighter: var(--ink-subtle);
+  --md-default-fg-color--lightest: var(--rule);
+  --md-code-bg-color: var(--quote-bg);
+  --md-code-fg-color: var(--ink);
+  --md-typeset-color: var(--ink);
+  --md-typeset-a-color: var(--link);
+  --md-accent-fg-color: var(--link-hover);
+  --md-accent-fg-color--transparent: var(--link-soft);
+  --md-accent-bg-color: var(--paper);
+  --md-accent-bg-color--light: rgba(20, 20, 19, 0.7);
+  --md-typeset-mark-color: rgba(212, 138, 75, 0.24);
+  --md-primary-fg-color: var(--paper);
+  --md-primary-fg-color--light: var(--quote-bg);
+  --md-primary-fg-color--dark: var(--rule);
+  --md-primary-bg-color: var(--ink);
+  --md-primary-bg-color--light: var(--ink-soft);
+}
+/* dark header and mobile menu title: same paper as the page, thin rule underneath (the theme makes them near-black) */
+[data-md-color-scheme="slate"][data-md-color-primary] .md-header {
+  background-color: var(--paper); color: var(--ink);
+}
+[data-md-color-scheme="slate"] .md-header { box-shadow: none; }
+[data-md-color-scheme="slate"] .md-search__form { background-color: var(--quote-bg); }
+
+/* header: the colour of the page; a hairline under it only once the text moves under it (reading.js adds
+   .is-scrolled) — no lines at rest (decision of the user 07.12.2026) */
+[data-md-color-scheme="default"] .md-header { box-shadow: none; }
+.md-header { border-bottom: 1px solid transparent; transition: border-color 0.15s ease; }
+.md-header.is-scrolled { border-bottom-color: var(--rule); }
+[data-md-color-scheme="default"] .md-header[data-md-state="shadow"],
+[data-md-color-scheme="default"] .md-header--shadow { box-shadow: none; }
+[data-md-color-scheme="default"] .md-search__form { background-color: var(--quote-bg); }
+
+/* ---------- Text ---------- */
+/* Book geometry (decision of the user 07.12.2026): 18 px text, line spacing 1.72, a column of about 68ch (65–70
+   Russian letters a line in Source Serif 4), headings slightly tight. The root size is held at 125% on every
+   screen — Material would enlarge everything on screens from 1600 px, and the text would leave 17–18 px. */
+html { font-size: 125%; }
+.md-typeset { font-size: 0.9rem; line-height: 1.72; color: var(--ink); }
+.md-typeset :is(h1, h2, h3) { letter-spacing: -0.015em; }
+.md-typeset h1 { font-weight: 700; color: var(--ink); margin-bottom: 0.6em; }
+.md-typeset h2 { font-weight: 700; margin-top: 2.4em; }   /* space, not a rule, before a section (07.12.2026) */
+.md-typeset h3 { font-size: 1.02em; font-weight: 700; margin: 2em 0 0.5em; }
+.md-typeset hr { border-bottom-color: var(--rule); }
+/* text column: 68ch of Source Serif 4 at 18 px (about 647 px) plus the page's own margins (2 × 1.2rem) */
+.md-content { max-width: 34.75rem; }
+
+/* a part of a longer text: «Часть вторая.» is the heading, the part's name stands under it in smaller type
+   (# Часть вторая. <span class="part-name">…</span>) — a long name does not fill half a phone's screen */
+.md-typeset h1 .part-name { display: block; margin-top: 0.35em; font-size: 0.62em; line-height: 1.35; letter-spacing: 0; }
+
+/* translator note */
+.md-typeset .tr-note { font-size: 0.86em; color: var(--ink-soft); margin: 0 0 1em; }
+
+/* ---------- Quotes ---------- */
+/* ordinary quote: words of a scholar, a book */
+.md-typeset blockquote {
+  color: var(--ink);
+  border-left: 3px solid var(--rule);
+  padding: 0.1em 0 0.1em 1.1rem;
+  margin: 1.2em 0 0.6em;
+}
+.md-typeset blockquote strong { font-weight: 700; }
+/* verse of the Qur'an — {: .ayah} */
+.md-typeset blockquote:has(.ayah) {
+  border-left: none;
+  background: var(--quote-bg);
+  padding: 0.9rem 1.2rem;
+  color: var(--ink);
+  font-size: 1.05em;
+}
+/* hadith — {: .hadith} */
+.md-typeset blockquote:has(.hadith) { border-left: 3px solid var(--link); color: var(--ink); }
+
+/* ---------- Sources under quotes ---------- */
+.md-typeset .source,
+.md-typeset p.src { font-size: 0.82em; color: var(--ink-soft); }
+.md-typeset .source { display: block; margin-top: 0.4em; }
+.md-typeset p.src { margin: 0.25em 0 0.2em; }
+.md-typeset p.att-cont { margin-top: 1.4em; margin-bottom: 0.4em; }
+
+/* ---------- "Download PDF" button ---------- */
+.md-typeset .md-button { font-size: 0.75rem; padding: 0.45em 1.2em; margin-bottom: 0.6em; }
+.md-typeset .md-button--primary { background-color: var(--link); border-color: var(--link); color: #fff; }
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary { color: var(--paper); }
+.md-typeset .md-button--primary:hover { background-color: var(--link-hover); border-color: var(--link-hover); }
+
+/* ---------- Rubric page: a catalogue, not a feed (verouchenie/index.md; built by sborka/kartochki.py) ----------
+   Decisions of the user 07.12.2026: books and articles in their own sections; the title comes first; one quiet
+   meta line; no type label and no month (the section heading says what it is; the home page shows what is new).
+   The books are sheets in a hairline frame on shaded paper, with air between them; the other sections are plain
+   lists through hairlines (decision of the user 11.12.2026 — from 07.12.2026 every text was a sheet, and the books
+   did not stand out): author small above the title, the title, the description, and at the foot a line with the
+   volume and «Читать →». Hover only changes the title — no lifting, no shadows. */
+.md-typeset .tr-lead { font-size: 1.05em; color: var(--ink-soft); margin: 0 0 1.6em; }
+/* «Опровержения», «Сборники»… — small headings in grey capitals */
+.md-typeset .tr-section + .tr-section { margin-top: 2.8rem; }
+.md-typeset h2.tr-h {
+  margin: 0 0 0.9rem; padding: 0; border: 0;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft);
+}
+.md-typeset .tr-cards { display: grid; gap: 1rem; }
+.md-typeset .tr-card {
+  position: relative; padding: 1.5rem 1.7rem 1.2rem;
+  border: 1px solid var(--rule); border-radius: 2px; background: var(--card-bg);
+}
+.md-typeset .tr-card > p { margin: 0; }
+.md-typeset .tr-card > .tr-avtor {
+  margin-bottom: 0.45rem; font-family: var(--sans); font-size: 0.6rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft);
+}
+.md-typeset .tr-avtor a { position: relative; z-index: 1; color: inherit; }   /* above the whole-card link */
+.md-typeset .tr-avtor a:hover { color: var(--link); }
+/* the title is h2 in a plain list and h3 under «Книги» / «Статьи» */
+.md-typeset .tr-title { margin: 0; padding: 0; border: 0; font-size: 1.5em; font-weight: 700; line-height: 1.25; }
+.md-typeset .tr-title a { color: var(--ink); }
+.md-typeset .tr-title a::after { content: ""; position: absolute; inset: 0; }   /* the whole card opens the text */
+.md-typeset .tr-card:hover .tr-title a {
+  color: var(--link);
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px;
+}
+/* the subtitle under the title, as .kn-subtitle on the text's own page (decision of the user 11.12.2026) */
+.md-typeset .tr-card > .tr-podzag { margin-top: 0.4em; font-size: 1.05em; line-height: 1.45; color: var(--ink-soft); }
+.md-typeset .tr-card > .tr-desc {   /* Inter, as every description (decision of the user 11.12.2026) */
+  margin-top: 0.65em; font-family: var(--sans); font-size: 0.75rem; line-height: 1.55; color: var(--ink-soft);
+}
+/* the foot of the card: only «≈ 15 мин · Читать →» (decision of the user 07.12.2026: files and the author's site
+   are on the text's own page) */
+.md-typeset .tr-card > .tr-meta {
+  margin-top: 1.1rem; padding-top: 0.75rem; border-top: 1px solid var(--rule);
+  font-family: var(--sans); font-size: 0.64rem; line-height: 1.7; color: var(--ink-soft);
+}
+.md-typeset .tr-meta > * + *::before {
+  content: "·"; display: inline-block; margin: 0 0.6em; color: var(--ink-soft); text-decoration: none;
+}
+.md-typeset .tr-meta a {
+  position: relative; z-index: 1;   /* above the whole-card link */
+  color: var(--ink-soft); text-decoration: underline; text-decoration-color: var(--rule);
+  text-decoration-thickness: 1px; text-underline-offset: 3px;
+}
+.md-typeset .tr-meta a:hover { color: var(--link); text-decoration-color: currentColor; }
+.md-typeset .tr-meta a.tr-read { color: var(--link); font-weight: 600; text-decoration: none; }
+.md-typeset .tr-meta a.tr-read:hover { text-decoration: underline; }
+/* every section but the books — a list through hairlines, as the entries on the home page (decision of the user
+   11.12.2026): a dark line under the section's heading, no frame and no shading, a smaller title, the foot line
+   without its own rule. The markup is the same as a sheet's (sborka/kartochki.py, _vid). */
+.md-typeset .tr-section:not(.tr-section--knigi) h2.tr-h { margin-bottom: 0; padding-bottom: 0.45rem; border-bottom: 1px solid var(--ink); }
+.md-typeset .tr-section:not(.tr-section--knigi) .tr-cards { display: block; }
+.md-typeset .tr-section:not(.tr-section--knigi) .tr-card {
+  padding: 1rem 0 0.95rem; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; background: none;
+}
+.md-typeset .tr-section:not(.tr-section--knigi) .tr-card:last-child { padding-bottom: 0; border-bottom: 0; }
+.md-typeset .tr-section:not(.tr-section--knigi) .tr-title { font-size: 1.25em; line-height: 1.3; }
+.md-typeset .tr-section:not(.tr-section--knigi) .tr-card > .tr-meta { margin-top: 0.45rem; padding-top: 0; border-top: 0; }
+/* Rubric page: topics. Text tabs above the cards (decision of the user 10.12.2026; before — framed buttons, the
+   chosen one filled with copper): no frames and no fill — small capitals in Inter, a hairline under the whole row;
+   the chosen topic is copper with a 1.5px copper line under it; the number of texts in Plex Mono. The tabs wrap onto
+   a second line when they do not fit (after the user's remark of 11.12.2026: with seven topics the row scrolled sideways
+   with a hidden scrollbar, and the last topics were not seen even on a computer); a tab itself never breaks.
+   Radio buttons inside labels; the rules that hide the cards of other topics are written into the page by
+   sborka/kartochki.py. Without :has() all the cards stay visible. Each tab has 0.15rem at the sides (the row is
+   pulled out by as much, so the words stand on the column's edge): room for the keyboard focus frame. */
+.md-typeset .tr-temy {
+  display: flex; flex-wrap: wrap; column-gap: 1rem; row-gap: 0.1rem; margin: -0.4em -0.15rem 2.2rem;
+  box-shadow: inset 0 -1px 0 var(--rule);   /* the hairline under the last line; the chosen tab's line stands on it */
+  white-space: nowrap;
+}
+.md-typeset .tr-tema {
+  position: relative; flex: 0 0 auto; display: inline-flex; align-items: baseline; gap: 0.45em;
+  cursor: pointer; user-select: none;
+  padding: 0.55rem 0.15rem 0.5rem; border-bottom: 1.5px solid transparent;
+  font-size: 0.62rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.md-typeset .tr-tema input { position: absolute; width: 1px; height: 1px; margin: -1px; opacity: 0; pointer-events: none; }
+.md-typeset .tr-tema-n { font-family: var(--mono); font-size: 0.9em; letter-spacing: 0; }
+.md-typeset .tr-tema:hover { color: var(--link); }
+.md-typeset .tr-tema:has(input:checked) { color: var(--link); border-bottom-color: var(--link); }
+.md-typeset .tr-tema:has(input:focus-visible) { outline: 2px solid var(--link); outline-offset: -2px; border-radius: 2px; }
+@media (prefers-reduced-motion: reduce) { .md-typeset .tr-tema { transition: none; } }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .tr-card { padding: 1.15rem 1.1rem 1rem; }
+  .md-typeset .tr-title { font-size: 1.3em; }
+  .md-typeset .tr-card > .tr-desc { font-size: 0.7rem; line-height: 1.5; }
+}
+
+/* ---------- Right-hand table of contents ---------- */
+.md-nav--secondary .md-nav__link { white-space: normal; }
+.md-nav__link--active, .md-nav__link:is(:focus, :hover) { color: var(--link); }
+
+/* ---------- Reading progress bar and "continue reading" note ---------- */
+.reading-progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 0;
+  background: var(--link); z-index: 10; transition: width .1s linear;
+}
+.resume-note {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: 1rem; z-index: 10;
+  background: #21201d; color: #fff; padding: .6rem 1rem; border-radius: 2px;
+  font-size: .75rem; line-height: 1.4; box-shadow: 0 2px 12px rgba(0,0,0,.25);
+}
+.resume-note a { color: #e3a066; margin-left: .3em; }   /* the note is dark in both schemes: the dark copper */
+@media (prefers-reduced-motion: reduce) { .reading-progress { transition: none; } }
+
+/* Arabic terms in the text */
+.md-typeset .term { font-style: italic; }
+
+/* no extra space inside quote boxes */
+.md-typeset blockquote > :first-child { margin-top: 0.35em; }
+.md-typeset blockquote > :last-child { margin-bottom: 0.35em; }
+.md-typeset blockquote:has(.ayah) > :first-child { margin-top: 0; }
+.md-typeset blockquote:has(.ayah) > :last-child { margin-bottom: 0; }
+
+/* ---------- Wordmark «₿alqani» (decision of the user 07.12.2026: a small book publisher's mark) ----------
+   Type only, no icon: the theme's logo is gone from the header (partials/header.html). Source Serif 4 SemiBold
+   (600), the text's own face (decision of the user 07.12.2026; before — a cut-down Merriweather). Lower case as
+   written, slightly tight, ink in both schemes; ₿ in the accent (copper). On hover the whole mark turns copper —
+   no underline, no shadow, no movement. The same mark in the footer. */
+.site-name {
+  font-family: "Source Serif 4", Georgia, serif; font-size: 1.15rem; font-weight: 600;
+  letter-spacing: -0.02em; line-height: 1; text-transform: none; white-space: nowrap;
+  color: var(--ink); text-decoration: none; transition: color 0.15s ease;
+}
+.md-header .site-name, .md-copyright.site-footer .site-name { color: var(--ink); text-decoration: none; }
+.site-name .bq-logo-mark { color: var(--link); transition: color 0.15s ease; }
+.md-header .site-name:hover, .md-copyright.site-footer .site-name:hover, .site-name:hover .bq-logo-mark { color: var(--link); }
+.site-name:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+.md-header__title { margin-left: 0.4rem; }
+@media screen and (min-width: 76.25em) { .md-header__title { margin-left: 1rem; } }
+
+/* ---------- Home page: the link «О чём этот сайт», books, rubrics ----------
+   Decisions of the user 07.12.2026 and 11.12.2026: the rubrics are in the header (on narrower screens — a row of
+   them at the top of the page, closed by a hairline); instead of an introduction one copper link, «О чём этот сайт»;
+   «Книги» — the books as sheets, two in a row (with an odd number the first takes the whole row), without a heading,
+   «КНИГА · автор» in each (on phones a row that scrolls sideways, the next book showing and fading out, «1 из 4»
+   under it), «Читать →» at the foot; under them a block for each rubric — its name with a dot in its colour,
+   «Все N →», and up to three newest texts as a plain list through hairlines: the title, the description, the genre
+   in copper and the author, the short month on the right. Titles in the serif, descriptions in Inter. Built by
+   sborka/kartochki.py. */
+/* Ink blue stays for quotations in «Краткое разъяснение значения ислама» (.kn-zitat). */
+[data-md-color-scheme="default"] { --c-ie: #2c5878; }
+[data-md-color-scheme="slate"]   { --c-ie: #9cc3e0; }
+/* the rubrics' colours, only in the rubrics' headings on the home page (decision of the user 07.12.2026, «вариант 1»;
+   before it the rubrics had no colours): conifer, claret, copper. Each passes 4.5:1 on the paper of its scheme. */
+[data-md-color-scheme="default"] { --r-verouchenie: #3f5b46; --r-ekonomicheskaya-nauka: #7a2e2a; --r-bitkoyn: var(--link); }
+[data-md-color-scheme="slate"]   { --r-verouchenie: #8fb59a; --r-ekonomicheskaya-nauka: #d98a80; --r-bitkoyn: var(--link); }
+
+/* one centred column, a little wider than an article */
+.md-content:has(.home) { max-width: 42rem; margin-inline: auto; }
+
+/* Girih ribbon (decision of the user 07.12.2026): a narrow geometric band, like the spine of a book, down the left
+   and the right edge of the window — home page only, wide screens only (from 1280 px). One tile, 32 × 32, repeated
+   downwards; light scheme #B5AC9C, dark #5C574D. The tile, as drawn:
+   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+     <g fill="none" stroke="#B5AC9C" stroke-width="0.8" stroke-linejoin="miter" stroke-linecap="square">
+       <line x1="3.5" y1="0" x2="3.5" y2="32"/>  <line x1="28.5" y1="0" x2="28.5" y2="32"/>
+       <polygon points="24.4,16 16,24.4 7.6,16 16,7.6"/>  <polygon points="21.94,21.94 10.06,21.94 10.06,10.06 21.94,10.06"/>
+       <polyline points="10.6,0 16,7.6 21.4,0"/>  <polyline points="10.6,32 16,24.4 21.4,32"/>
+       <line x1="3.5" y1="16" x2="7.6" y2="16"/>  <line x1="24.4" y1="16" x2="28.5" y2="16"/>
+       <line x1="3.5" y1="0" x2="10.06" y2="10.06"/>  <line x1="28.5" y1="0" x2="21.94" y2="10.06"/>
+       <line x1="3.5" y1="32" x2="10.06" y2="21.94"/>  <line x1="28.5" y1="32" x2="21.94" y2="21.94"/>
+     </g>
+   </svg> */
+[data-md-color-scheme="default"] {
+  --girih-url: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23B5AC9C%22%20stroke-width%3D%220.8%22%20stroke-linejoin%3D%22miter%22%20stroke-linecap%3D%22square%22%3E%0A%20%20%20%20%3Cline%20x1%3D%223.5%22%20y1%3D%220%22%20x2%3D%223.5%22%20y2%3D%2232%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%2228.5%22%20y1%3D%220%22%20x2%3D%2228.5%22%20y2%3D%2232%22%2F%3E%0A%20%20%20%20%3Cpolygon%20points%3D%2224.4%2C16%2016%2C24.4%207.6%2C16%2016%2C7.6%22%2F%3E%0A%20%20%20%20%3Cpolygon%20points%3D%2221.94%2C21.94%2010.06%2C21.94%2010.06%2C10.06%2021.94%2C10.06%22%2F%3E%0A%20%20%20%20%3Cpolyline%20points%3D%2210.6%2C0%2016%2C7.6%2021.4%2C0%22%2F%3E%0A%20%20%20%20%3Cpolyline%20points%3D%2210.6%2C32%2016%2C24.4%2021.4%2C32%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%223.5%22%20y1%3D%2216%22%20x2%3D%227.6%22%20y2%3D%2216%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%2224.4%22%20y1%3D%2216%22%20x2%3D%2228.5%22%20y2%3D%2216%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%223.5%22%20y1%3D%220%22%20x2%3D%2210.06%22%20y2%3D%2210.06%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%2228.5%22%20y1%3D%220%22%20x2%3D%2221.94%22%20y2%3D%2210.06%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%223.5%22%20y1%3D%2232%22%20x2%3D%2210.06%22%20y2%3D%2221.94%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%2228.5%22%20y1%3D%2232%22%20x2%3D%2221.94%22%20y2%3D%2221.94%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E");
+}
+[data-md-color-scheme="slate"] {
+  --girih-url: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%235C574D%22%20stroke-width%3D%220.8%22%20stroke-linejoin%3D%22miter%22%20stroke-linecap%3D%22square%22%3E%0A%20%20%20%20%3Cline%20x1%3D%223.5%22%20y1%3D%220%22%20x2%3D%223.5%22%20y2%3D%2232%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%2228.5%22%20y1%3D%220%22%20x2%3D%2228.5%22%20y2%3D%2232%22%2F%3E%0A%20%20%20%20%3Cpolygon%20points%3D%2224.4%2C16%2016%2C24.4%207.6%2C16%2016%2C7.6%22%2F%3E%0A%20%20%20%20%3Cpolygon%20points%3D%2221.94%2C21.94%2010.06%2C21.94%2010.06%2C10.06%2021.94%2C10.06%22%2F%3E%0A%20%20%20%20%3Cpolyline%20points%3D%2210.6%2C0%2016%2C7.6%2021.4%2C0%22%2F%3E%0A%20%20%20%20%3Cpolyline%20points%3D%2210.6%2C32%2016%2C24.4%2021.4%2C32%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%223.5%22%20y1%3D%2216%22%20x2%3D%227.6%22%20y2%3D%2216%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%2224.4%22%20y1%3D%2216%22%20x2%3D%2228.5%22%20y2%3D%2216%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%223.5%22%20y1%3D%220%22%20x2%3D%2210.06%22%20y2%3D%2210.06%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%2228.5%22%20y1%3D%220%22%20x2%3D%2221.94%22%20y2%3D%2210.06%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%223.5%22%20y1%3D%2232%22%20x2%3D%2210.06%22%20y2%3D%2221.94%22%2F%3E%0A%20%20%20%20%3Cline%20x1%3D%2228.5%22%20y1%3D%2232%22%20x2%3D%2221.94%22%20y2%3D%2221.94%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E");
+}
+@media screen and (min-width: 1280px) {
+  .md-typeset .home::before,
+  .md-typeset .home::after {
+    content: ""; position: fixed; top: 4.5rem; bottom: 0; width: 32px; pointer-events: none; z-index: 0; opacity: 0.71;
+    background-image: var(--girih-url); background-repeat: repeat-y; background-size: 32px 34px; background-position: center top;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 6%, #000 92%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 6%, #000 92%, transparent 100%);
+  }
+  .md-typeset .home::before { left: 0; border-right: 1px solid var(--rule); }
+  .md-typeset .home::after { right: 0; border-left: 1px solid var(--rule); }
+}
+.md-typeset .home { font-size: 0.95rem; padding-bottom: 2.5rem; }
+
+.home-hero { padding: 1.2rem 0 0.4rem; }   /* 2.2rem while a sentence stood here; a lone link needs less air above */
+/* the rubrics at the top of the page where the header has no room for them (phones, narrow tablets: below 60em,
+   the width at which they appear in the header) — the same small links as in the header (decision of the user
+   07.12.2026: the row under the title is gone, but a phone must still reach the rubrics from the home page) */
+.home-rubriki { display: none; }
+/* «вариант 1» (decision of the user 07.12.2026): the row sits right under the site name and is closed by a hairline
+   across the whole screen, so that the name and the rubrics read as one header; it never wraps — on a narrow phone
+   or with large system type it scrolls sideways instead (no scrollbar shown) */
+@media screen and (max-width: 59.9375em) {
+  .home-rubriki {
+    display: flex; flex-wrap: nowrap; gap: 0.9rem; overflow-x: auto; white-space: nowrap;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    margin: -0.55rem -0.8rem 0; padding: 0 0.8rem 0.6rem; border-bottom: 1px solid var(--rule);
+    font-family: var(--sans); font-size: 0.6rem; font-weight: 500; line-height: 1.5;
+  }
+  .home-rubriki::-webkit-scrollbar { display: none; }
+  .md-typeset .home-rubriki a { flex: 0 0 auto; color: var(--ink-soft); text-decoration: none; -webkit-tap-highlight-color: transparent; }
+  .md-typeset .home-rubriki a:hover { color: var(--ink); }
+  .home-rubriki + .home-hero { padding-top: 1.4rem; }
+}
+/* instead of an introduction — one copper link, «О чём этот сайт», to «О сайте», with no arrow (decision of the user
+   11.12.2026: the sentence «Боснийский — о вероучении…» repeated the row of rubrics, and a newcomer did not know
+   that «Боснийский» is the site's name). The sentence stays as the page's h1 — out of sight, for search engines and
+   screen readers, and so that the theme does not add a «Главная» heading. */
+.md-typeset .home-hero h1.home-zagolovok {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+.md-typeset .home-hero p.home-osayte { margin: 0; font-family: var(--sans); font-size: 0.8rem; font-weight: 500; line-height: 1.5; }
+.md-typeset .home-hero p.home-osayte a { color: var(--link); text-decoration: none; -webkit-tap-highlight-color: transparent; }
+.md-typeset .home-hero p.home-osayte a:hover,
+.md-typeset .home-hero p.home-osayte a:focus-visible {
+  color: var(--link-hover); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em;
+}
+
+.md-typeset .home-hero + .home-knigi { margin-top: 1.4rem; }   /* «Книги» have no heading (11.12.2026) */
+
+/* «Книги»: sheets in a hairline frame on shaded paper, as on the rubric pages; two in a row, of equal height —
+   no heading above them; above the title the genre in copper and the author, «КНИГА · АБУ ХАМЗА ИБНУ МУСАФИР»
+   (decision of the user 11.12.2026), the title, the description (in full on wide screens; on phones three lines at most,
+   since 11.12.2026), at the foot the reading time and «Читать →». The whole sheet opens the book. */
+.home-knigi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.md-typeset .home-kniga {
+  position: relative; display: flex; flex-direction: column; padding: 1.2rem 1.3rem 0.95rem;
+  border: 1px solid var(--rule); border-radius: 2px; background: var(--card-bg);
+}
+.md-typeset .home-kniga > p { margin: 0; }
+.md-typeset .home-kniga > .home-kniga-avtor {
+  margin-bottom: 0.45rem; font-family: var(--sans); font-size: 0.58rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft);
+}
+.md-typeset h3.home-kniga-title { margin: 0; font-size: 1.12em; font-weight: 700; line-height: 1.3; letter-spacing: 0; }
+.md-typeset .home-kniga-title a { color: var(--ink); }
+.md-typeset .home-kniga-title a::after { content: ""; position: absolute; inset: 0; }
+.md-typeset .home-kniga:hover .home-kniga-title a {
+  color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px;
+}
+/* the description in Inter, as everywhere (decision of the user 11.12.2026: titles in the serif, descriptions in Inter;
+   before it the books' descriptions were in the serif and those of «Последнее» in Inter) */
+.md-typeset .home-kniga > .home-kniga-desc {
+  margin-top: 0.55em; font-family: var(--sans); font-size: 0.75rem; line-height: 1.5; color: var(--ink-soft);
+}
+/* the foot: a hairline, the volume on the left, «Читать →» on the right. The hairline is drawn by an absolute
+   ::before (not a flex item), and .home-kniga-meta stays a child of the sheet: reading.js puts «Продолжить» before it */
+.md-typeset .home-kniga > .home-kniga-meta {
+  position: relative; display: flex; justify-content: space-between; align-items: baseline; gap: 0.6rem;
+  margin-top: auto; padding-top: calc(0.9rem + 0.6rem + 1px);
+  font-family: var(--sans); font-size: 0.62rem; line-height: 1.6; color: var(--ink-soft);
+}
+.md-typeset .home-kniga-meta::before { content: ""; position: absolute; left: 0; right: 0; top: 0.9rem; border-top: 1px solid var(--rule); }
+.md-typeset .home-kniga-obyom > * + *::before { content: "·"; display: inline-block; margin: 0 0.55em; }
+.md-typeset .home-kniga-read { font-family: var(--sans); font-size: 1.04em; font-weight: 500; color: var(--link); white-space: nowrap; }
+/* an odd number of books (decision of the user 11.12.2026: with three the last one stood alone, half the row empty):
+   the first book takes the whole row — a larger title, the description at a readable width — and the others stand
+   two in a row under it. Only where the books are a grid: on phones they are a row that scrolls sideways. */
+@media screen and (min-width: 45em) {
+  .home-knigi > .home-kniga:first-child:nth-last-child(odd):not(:only-child) { grid-column: 1 / -1; }
+  .md-typeset .home-knigi > .home-kniga:first-child:nth-last-child(odd):not(:only-child) h3.home-kniga-title { font-size: 1.5em; line-height: 1.22; }
+  .md-typeset .home-knigi > .home-kniga:first-child:nth-last-child(odd):not(:only-child) > .home-kniga-desc { max-width: 36em; font-size: 0.8rem; }
+}
+/* «1 из 4» under the books (reading.js) — only on phones, where they scroll sideways; empty elsewhere */
+.md-typeset p.home-schet:empty { display: none; }
+
+/* the rubrics under the books (sborka/kartochki.py; decision of the user 11.12.2026 — before it one feed, «Последнее»,
+   where five entries of six were of one rubric): a block for each rubric — its name (a link) with a dot in the
+   rubric's colour, a line under it, on the right «Все N →» when the rubric has more texts than are shown — and up to
+   three of its newest texts: the title (SemiBold, lighter than the books' titles); the description in Inter, smaller
+   than the title; under it the genre and the author, on the right the short month («дек 2026», Plex Mono);
+   hairlines between the entries. A new rubric needs its colour here (--r-<рубрика>), or its dot is grey. */
+.md-typeset .home-rub { margin-top: 2.4rem; --rc: var(--ink-soft); }
+.md-typeset .home-rub--verouchenie { --rc: var(--r-verouchenie); }
+.md-typeset .home-rub--ekonomicheskaya-nauka { --rc: var(--r-ekonomicheskaya-nauka); }
+.md-typeset .home-rub--bitkoyn { --rc: var(--r-bitkoyn); }
+.md-typeset .home-rub-h {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;
+  padding-bottom: 0.45rem; margin-bottom: 0.2rem; border-bottom: 1px solid var(--ink);
+}
+.md-typeset .home-rub-h h2 { margin: 0; padding: 0; border: 0; font-size: 1.1em; font-weight: 700; line-height: 1.25; letter-spacing: 0; }
+.md-typeset .home-rub-h h2 a { color: var(--ink); text-decoration: none; }
+.md-typeset .home-rub-h h2 a::before {
+  content: ""; display: inline-block; width: 0.42em; height: 0.42em; margin-right: 0.5em; border-radius: 50%;
+  background: var(--rc); vertical-align: 0.12em;
+}
+.md-typeset .home-rub-h h2 a:hover, .md-typeset .home-rub-h h2 a:focus-visible { color: var(--link); }
+.md-typeset a.home-rub-vse { flex: 0 0 auto; font-family: var(--sans); font-size: 0.68rem; font-weight: 500; color: var(--link); text-decoration: none; white-space: nowrap; }
+.md-typeset a.home-rub-vse:hover, .md-typeset a.home-rub-vse:focus-visible { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.md-typeset .entry { padding: 1rem 0; }
+.md-typeset .entry + .entry { border-top: 1px solid var(--rule); }
+.md-typeset .home-rub > .entry:last-child { padding-bottom: 0; }
+.md-typeset h3.entry-title { margin: 0; font-size: 1.05em; font-weight: 600; line-height: 1.3; letter-spacing: 0; }
+.md-typeset .entry-title a { color: var(--ink); }
+.md-typeset .entry-title a:hover { color: var(--link); }
+.md-typeset .entry > .entry-desc {
+  margin: 0.25rem 0 0; max-width: 34rem; font-family: var(--sans); font-size: 0.75rem; line-height: 1.5; color: var(--ink-soft);
+}
+.md-typeset .entry > .entry-avtor {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 0.8rem;
+  margin: 0.4rem 0 0; font-family: var(--sans); font-size: 0.625rem; line-height: 1.5; color: var(--ink-soft);
+}
+.md-typeset .entry-avtor > .entry-date { flex: 0 0 auto; margin-left: auto; font-size: 0.95em; }
+/* the genre at the start of that line — copper capitals, as in the top left corner of the link previews
+   (sborka/prevyu.py; decision of the user 11.12.2026): «ОПРОВЕРЖЕНИЕ · Абу Аиш». No label «Статья». */
+.md-typeset .metka { font-weight: 600; font-size: 0.9em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--link); }
+.md-typeset .entry-chto > .metka + *::before { content: "·"; display: inline-block; margin: 0 0.5em; color: var(--ink-soft); }
+/* the author's page: «Работы на сайте» (sborka/raboty.py, decision of the user 11.12.2026) — an ordinary list; the label
+   of the card after the title is small and grey, so that it does not read as part of the copper link */
+.md-typeset .avtor-raboty .metka { margin-left: 0.45em; font-family: var(--sans); font-size: 0.6em; color: var(--ink-subtle); white-space: nowrap; }
+/* «КНИГА · АВТОР» above the title of a book (home page, rubric page): the genre keeps the kicker's size; the line
+   breaks only after the dot, never inside the author's name (sborka/kartochki.py, _kicker) */
+.md-typeset :is(.home-kniga-avtor, .tr-avtor) > .metka { font-size: 1em; letter-spacing: inherit; }
+.md-typeset :is(.home-kniga-avtor, .tr-avtor) > .kto { white-space: nowrap; }
+/* «Продолжить: глава …» (reading.js) under a book or a text the reader has started */
+.md-typeset .home p.entry-resume { position: relative; z-index: 1; margin: 0.45em 0 0; font-size: 0.85em; }
+
+/* phones. The first screen (decision of the user 07.12.2026, «вариант 1»; 11.12.2026): the rubrics, the line with
+   «О чём этот сайт», the books — one sheet in view, the next one showing — and under them the first rubric with its newest text.
+   The spacing is tight.
+   «Продолжить: глава →» (reading.js) is not shown on the home page on phones (decision of the user 07.12.2026):
+   it pushed the newest text below the first screen; the book's first page still offers it. */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .home p.entry-resume { display: none; }
+  .home-hero { padding-top: 0.8rem; }
+  .home-rubriki + .home-hero { padding-top: 0.75rem; }
+  .md-typeset .home-hero + .home-knigi { margin-top: 0.8rem; }
+  .md-typeset .home-rub { margin-top: 1.5rem; }
+  .md-typeset p.home-schet:not(:empty) + .home-latest > .home-rub:first-child { margin-top: 0.7rem; }
+  .md-typeset .home-rub-h h2 { font-size: 1em; }
+  /* the books in a row that scrolls sideways (decision of the user 07.12.2026, «вариант 1»): the edge of the next
+     sheet shows, so the reader knows there is more; one book — the full width. Since 11.12.2026 (decision of the
+     user: the next sheet was cut mid-word and looked like a fault) each sheet is 82% of the row, the next one shows
+     by a sixth of the screen and fades out towards the edge of the screen; under the row — «1 из 4».
+     The fade and the number are set by reading.js (classes lenta, lenta-nachalo, lenta-konets; p.home-schet):
+     without the script the row simply scrolls. The masks below are the geometry of the row: a sheet is
+     82% × (W − 1.6rem) wide, the row has 0.8rem at the sides, 0.6rem between the sheets, so the next sheet starts
+     at 82% + 0.088rem of the row's width W, and at the end of the row the one before ends at 18% − 0.088rem. */
+  .home-knigi {
+    display: flex; gap: 0.6rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+    margin: 0 -0.8rem; padding: 0 0.8rem 0.2rem; scroll-padding-inline: 0.8rem;
+  }
+  .home-knigi::-webkit-scrollbar { display: none; }
+  .md-typeset .home-kniga { flex: 0 0 82%; scroll-snap-align: start; padding: 0.8rem 0.8rem 0.6rem; }
+  .home-knigi.lenta {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 0.8rem, #000 calc(82% + 0.1rem), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, #000 0.8rem, #000 calc(82% + 0.1rem), transparent 100%);
+  }
+  .home-knigi.lenta.lenta-nachalo {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(82% + 0.1rem), transparent 100%);
+    mask-image: linear-gradient(to right, #000 calc(82% + 0.1rem), transparent 100%);
+  }
+  .home-knigi.lenta.lenta-konets {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 calc(18% - 0.1rem));
+    mask-image: linear-gradient(to right, transparent 0, #000 calc(18% - 0.1rem));
+  }
+  /* «1 из 4» under the row, on the right — Plex Mono, as the other numbers of the site («Книги» have no heading
+     since 11.12.2026, so the number stands under the sheets; the first rubric comes up by as much) */
+  .md-typeset p.home-schet {
+    margin: 0.35rem 0 0; text-align: right; font-family: var(--mono); font-size: 0.56rem; line-height: 1.5;
+    letter-spacing: 0.02em; color: var(--ink-soft);
+  }
+  .md-typeset .home-kniga:only-child { flex-basis: 100%; }
+  .md-typeset h3.home-kniga-title { font-size: 1em; }
+  /* three lines at most, the rest behind «…» (decision of the user 11.12.2026): every sheet of the row is as tall as
+     the others and the newest text of the first rubric comes into the first screen; the whole text is on the book's page */
+  .md-typeset .home-kniga > .home-kniga-desc {
+    font-size: 0.7rem; line-height: 1.45;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden;
+  }
+  .md-typeset .home-kniga > .home-kniga-meta { padding-top: calc(0.6rem + 0.45rem + 1px); }
+  .md-typeset .home-kniga-meta::before { top: 0.6rem; }
+  .md-typeset .home-hero p.home-osayte { font-size: 0.75rem; }
+  .md-typeset h3.entry-title { font-size: 1em; }
+  .md-typeset .entry > .entry-desc { font-size: 0.7rem; line-height: 1.45; }
+  .md-typeset .entry > .entry-avtor { font-size: 0.6rem; }
+  .md-typeset .home { padding-bottom: 0.6rem; }
+}
+
+/* ---------- Footer: light, with a thin rule instead of the dark band ---------- */
+[data-md-color-scheme] {
+  --md-footer-bg-color: var(--md-default-bg-color);
+  --md-footer-bg-color--dark: var(--md-default-bg-color);
+  --md-footer-fg-color: var(--ink-soft);
+  --md-footer-fg-color--light: var(--ink-soft);
+  --md-footer-fg-color--lighter: var(--ink-soft);
+}
+/* home page: no lines at all — neither under the header nor above the footer */
+/* one line: ₿alqani · О сайте · @balqaniy в Telegram — in line with the text column */
+.md-footer-meta__inner { max-width: 37.6rem; padding: 0.6rem 0.8rem; }
+.md-copyright.site-footer { width: auto; margin: 0; padding: 0.4rem 0; overflow: hidden; font-size: 0.68rem; color: var(--ink-soft); }
+/* a dot before every link; the row is shifted left so that the dot of the first link in each line is cut off */
+.site-footer__in { display: flex; flex-wrap: wrap; gap: 0.2rem 0; margin-left: -1.4rem; }
+.site-footer__in > a { position: relative; padding-left: 1.4rem; }
+.site-footer__in > a::before { content: "·"; position: absolute; left: 0.58rem; color: var(--ink-soft); font-weight: 400; }
+.md-copyright.site-footer a { color: var(--ink-soft); }
+.md-copyright.site-footer a:hover { color: var(--link); }
+.site-footer__in { align-items: baseline; }   /* the larger wordmark sits on the links' line */
+/* the rubrics above that line — only where the header has no room for them (below 60em: phones, narrow tablets):
+   on a phone an inner page had no way to another rubric (decision of the user 11.12.2026). Inter SemiBold in the
+   colour of the text, a hairline under the row. */
+.site-footer__rubriki { display: none; }
+@media screen and (max-width: 59.9375em) {
+  .site-footer__rubriki {
+    display: flex; flex-wrap: wrap; gap: 0.2rem 1.2rem; padding-bottom: 0.7rem; margin-bottom: 0.7rem;
+    border-bottom: 1px solid var(--rule); font-size: 0.72rem; font-weight: 600;
+  }
+  .md-copyright.site-footer .site-footer__rubriki a { color: var(--ink); text-decoration: none; }
+  .md-copyright.site-footer .site-footer__rubriki a:hover { color: var(--link); }
+}
+
+/* ---------- Arabic text: Amiri (Khaled Hosny, OFL) — loaded only on pages that contain Arabic ---------- */
+@font-face { font-family: "Amiri"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("../fonts/amiri-arabic-400-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC; }
+@font-face { font-family: "Amiri"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("../fonts/amiri-arabic-700-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC; }
+.md-typeset [lang="ar"] { font-family: "Amiri", "Noto Naskh Arabic", "Geeza Pro", "Times New Roman", serif; font-style: normal; }
+
+/* ---------- Book copied from ibnu-musafir.com: «Учение о монотеизме» (tools/kniga_sync.py) ----------
+   Same meaning of each block as on the author's site, drawn in this site's colours. */
+.md-typeset .kn-meta { font-size: 0.78em; color: var(--ink-soft); margin: -0.2em 0 1.8em; }
+.md-typeset .kn-meta a { color: var(--ink-soft); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+.md-typeset .kn-meta a:hover { color: var(--link); }
+
+/* Arabic quote, and its Russian translation right under it — one shaded block */
+.md-typeset .kn-ar {
+  direction: rtl; text-align: right; font-size: 1.32em; line-height: 1.95;
+  background: var(--quote-bg); padding: 0.7rem 1.1rem; margin: 1.3em 0 0; border-radius: 2px 2px 0 0;
+}
+.md-typeset .kn-ar + .kn-ar { margin-top: 0; padding-top: 0; border-radius: 0; }
+.md-typeset .kn-tr {
+  background: var(--quote-bg); border-left: 3px solid var(--link);
+  padding: 0.55rem 1.1rem; margin: 1.3em 0;
+}
+.md-typeset .kn-ar + .kn-tr { margin-top: 0; border-radius: 0 0 2px 2px; }
+.md-typeset .kn-tr + .kn-tr { margin-top: -1.3em; padding-top: 0.15rem; }
+.md-typeset .kn-tr:has(+ .kn-tr) { padding-bottom: 0.15rem; }
+.md-typeset .kn-ar + .kn-tr, .md-typeset .kn-ar ~ .kn-tr { border-left-color: var(--link); }
+
+/* Qur'an verse: Arabic, translation and reference together, centred */
+.md-typeset .kn-ayah { background: var(--quote-bg); border-left: 3px solid var(--link); margin: 1.4em 0; padding: 0.9rem 1.2rem 0.8rem; text-align: center; }
+.md-typeset .kn-ayah .kn-ar, .md-typeset .kn-ayah .kn-tr { background: none; border: 0; padding: 0; margin: 0 0 0.4em; text-align: center; }
+.md-typeset .kn-ayah .kn-ar { color: var(--link); line-height: 1.8; }
+.md-typeset .kn-ayah .kn-src { margin: 0.2em 0 0; }
+.md-typeset .kn-src { font-size: 0.82em; color: var(--ink-soft); }
+.md-typeset .kn-cite { color: var(--link); }
+/* quotation in running text: hadith, words of the salaf («Краткое разъяснение значения ислама») */
+.md-typeset .kn-zitat { color: var(--c-ie); }
+
+/* quotation from another author */
+.md-typeset .kn-quote { border-left: 3px solid var(--rule); padding: 0.1em 0 0.1em 1.1rem; margin: 1.3em 0; color: var(--ink); }
+.md-typeset .kn-quote .kn-tr { background: none; border: 0; padding: 0; margin: 0.6em 0; }
+
+/* lists and the index of authors */
+.md-typeset ul.kn-list { list-style: disc; }
+.md-typeset .kn-authors { list-style: none; margin-left: 0; padding-left: 0; }
+.md-typeset .kn-authors li { display: flex; gap: 1rem; align-items: baseline; margin: 0 0 0.35em; }
+.md-typeset .kn-a-date { flex: none; min-width: 5.2rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+
+/* glossary, sources and the author's books at the end of «Краткое разъяснение значения ислама» (block kn-pril) */
+.md-typeset .kn-pril-lead { color: var(--ink-soft); }
+.md-typeset .kn-pril .kn-a-date { min-width: 2.2rem; }
+.md-typeset .kn-gl dt { font-weight: 700; margin: 1.1em 0 0; scroll-margin-top: 4rem; }
+.md-typeset .kn-gl dd { margin: 0.15em 0 0; }
+.md-typeset .kn-gl-pl { font-weight: 400; color: var(--ink-soft); }
+.md-typeset .kn-trud { margin: 1.6em 0; }
+.md-typeset .kn-trud p { margin: 0 0 0.4em; }
+.md-typeset .kn-trud-name { font-weight: 700; font-size: 1.1em; }
+.md-typeset .kn-trud-sub { font-style: italic; color: var(--ink-soft); font-size: 0.9em; }
+
+/* closing formulas */
+.md-typeset .kn-formula { direction: rtl; text-align: center; background: var(--quote-bg); padding: 0.9rem 1.2rem; margin: 1.6em 0; font-size: 1.25em; }
+.md-typeset .kn-formula p { margin: 0.2em 0; }
+.md-typeset .kn-center { text-align: center; }
+
+/* honorifics after names, as Arabic words (ﷺ is a sign drawn by the Salawat font) */
+.md-typeset .kn-ez { font-size: 1.2em; line-height: 1; white-space: nowrap; }
+
+/* Arabic words inside a Russian line (ﷺ, عليه السلام, رضي الله عنه, ﴾ ﴿ around a verse, short quotations): Amiri is
+   taller than Source Serif 4, and such a line would come out higher than the others. The word stands on the
+   line's baseline with line-height 1 (decision of the user 07.12.2026) and does not push its line apart.
+   Whole Arabic paragraphs (kn-ar, kn-formula) keep their own spacing. */
+.md-typeset :is(p, li, dd, td, h2, h3) span[lang="ar"], .md-typeset .kn-ez { line-height: 1; vertical-align: baseline; }
+.md-typeset :is(.kn-ar, .kn-formula) span[lang="ar"] { line-height: inherit; }
+
+/* footnotes */
+.md-typeset .kn-fnref { font-size: 0.72em; line-height: 0; }
+.md-typeset .kn-fnref a { text-decoration: none; }
+.md-typeset .kn-fn { margin-top: 3.5em; font-size: 0.8em; color: var(--ink-soft); }
+.md-typeset .kn-fn-title { font-weight: 700; color: var(--ink); margin: 0 0 0.8em; }
+.md-typeset .kn-fn ol { margin-left: 1.6em; }
+.md-typeset .kn-fn li { margin: 0 0 0.6em; scroll-margin-top: 4rem; }
+.md-typeset .kn-fn li p { margin: 0 0 0.5em; }
+.md-typeset .kn-fn li:target { color: var(--ink); }
+.md-typeset .kn-fnback { text-decoration: none; margin-left: 0.2em; }
+
+/* previous / contents / next */
+.md-typeset .kn-pager {
+  display: grid; grid-template-columns: 1fr auto 1fr; gap: 1rem; align-items: start;
+  margin-top: 3.5rem; font-size: 0.8em; line-height: 1.45;
+}
+.md-typeset .kn-pager a { color: var(--ink-soft); }
+.md-typeset .kn-pager a:hover { color: var(--link); }
+.md-typeset .kn-next { text-align: right; }
+.md-typeset .kn-toc-link { white-space: nowrap; }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .kn-pager { grid-template-columns: 1fr 1fr; }
+  .md-typeset .kn-toc-link { grid-column: 1 / -1; grid-row: 1; text-align: center; }
+}
+
+/* the book's own page: author, dates, buttons, contents (no cover image) */
+.md-typeset .kn-subtitle { font-size: 1.05em; color: var(--ink-soft); margin: -0.3em 0 1.6em; }
+.md-typeset .kn-book { margin: 0 0 1.4em; }
+.md-typeset .kn-book-info p { margin: 0 0 0.35em; }
+/* label and value side by side: a long value wraps under its own first word, not under the label */
+.md-typeset .kn-line { display: flex; align-items: baseline; column-gap: 0.6em; }
+/* «Автор», «Оригинал», «Перевод»: small capitals in Inter, the name in the text's face
+   (the title block in the manner of the Austrian Institute Papers, decision of the user 06.12.2026) */
+.md-typeset .kn-label {
+  flex: none; min-width: 6.4rem; font-family: var(--sans); font-size: 0.56rem; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--link); transform: translateY(-0.1em);
+}
+.md-typeset .kn-book-info .kn-line a { color: var(--ink); }
+.md-typeset .kn-book-info .kn-line a:hover { color: var(--link); }
+/* «Скачать: PDF · EPUB» — the last line of the title block (sborka/fayly.py; decision of the user 11.12.2026: the
+   copper button «Скачать PDF» was the loudest thing on the first screen of an article and pushed the text down):
+   the links in Inter, copper, underlined — they are files, not names */
+.md-typeset .kn-book-info .kn-line.kn-fayly a {
+  font-family: var(--sans); font-size: 0.8em; font-weight: 600; color: var(--link);
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em;
+}
+.md-typeset .kn-book-info .kn-line.kn-fayly a:hover { color: var(--link-hover); }
+.md-typeset .kn-fayly .kn-tochka { padding: 0 0.5em; color: var(--ink-subtle); }
+/* «✓ Заверено в блокчейне биткойна» at the end of the title block (sborka/avtorstvo.py, decision of the
+   user 07.12.2026): small copper capitals in IBM Plex Mono (the blockchain mark), a link to «Как проверить авторство» */
+.md-typeset .zaver {
+  font-family: var(--mono); font-size: 0.56rem; font-weight: 500; font-style: normal; line-height: 1.5;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--link);
+}
+.md-typeset .kn-book .zaver { margin: 0.75em 0 0; }
+.md-typeset .kn-meta .zaver { display: block; margin-top: 0.6em; }
+.md-typeset .zaver a { color: inherit; text-decoration: none; }
+.md-typeset .zaver a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+.md-typeset .kn-line > :not(.kn-label) { min-width: 0; }
+.md-typeset .kn-dates { font-size: 0.85em; color: var(--ink-soft); }
+.md-typeset .kn-buttons { margin-top: 1em !important; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.md-typeset .kn-buttons .md-button { margin: 0; border-radius: 2px; }
+.md-typeset .kn-buttons .md-button:not(.md-button--primary) { color: var(--ink); border-color: var(--rule); }
+/* translator's note under the title: a shaded box with a bar, in Inter — the reader sees at once
+   which words are the translator's (as the «Notes» box of the Austrian Institute Papers, 06.12.2026) */
+.md-typeset .kn-note {
+  margin: 0 0 1.6rem; padding: 0.75rem 1.1rem; border-left: 3px solid var(--link); background: var(--quote-bg);
+  font-family: var(--sans); font-size: 0.72rem; line-height: 1.55; color: var(--ink);
+}
+.md-typeset .kn-note a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.md-typeset .kn-contents > ul > li { margin-bottom: 0.5em; }
+.md-typeset .kn-contents > ul > li > a { font-weight: 700; }
+.md-typeset .kn-contents ul ul { margin-top: 0.3em; }
+.md-typeset .kn-contents ul ul li { margin-bottom: 0.15em; }
+
+/* ---------- Columns: «Содержание» on the left, the text in the middle ----------
+   «Содержание» (overrides/partials/sod.html) is the only column: on wide screens it stands on the left, and an
+   empty column as wide as it on the right keeps the text in the middle of the page. Pages without it (home page,
+   rubrics) have the text in the middle alone. Phones and tablets: the same block is a sheet from below
+   (section «Содержание»). */
+@media screen and (min-width: 76.25em) {
+  .md-content { margin-inline: auto; }
+  .md-content > .md-content__inner { margin-left: 1.2rem; margin-right: 1.2rem; }
+  .md-main__inner:has(> .sod)::after { content: ""; flex: 0 0 12.1rem; order: 3; }
+}
+
+/* Small laptops and tablets held sideways (960–1220 px): the text column stands in the middle of the window */
+@media screen and (min-width: 60em) and (max-width: 76.234375em) {
+  .md-main__inner { justify-content: center; }
+}
+
+/* The page's headings in «Содержание», chapters that open (pages with `toc_collapse: true`, overrides/main.html):
+   only the chapters (## headings) are listed; the chapter name leads to the chapter, the arrow to its right
+   (a separate button, docs/assets/js/reading.js) shows or hides the names under it.
+   Nothing opens by itself while reading; the chapter being read is coloured. */
+html.toc-collapse .md-nav--secondary > .md-nav__list > .md-nav__item > .md-nav { display: none; }
+html.toc-collapse .md-nav--secondary > .md-nav__list > .md-nav__item.toc-open > .md-nav { display: block; }
+html.toc-collapse .md-nav--secondary > .md-nav__list > .md-nav__item.toc-folding { display: flex; flex-wrap: wrap; align-items: stretch; }
+html.toc-collapse .md-nav--secondary > .md-nav__list > .md-nav__item.toc-folding > .md-nav__link { flex: 1 1 0; min-width: 0; }
+html.toc-collapse .md-nav--secondary > .md-nav__list > .md-nav__item.toc-folding > .md-nav { flex: 0 0 100%; }
+.toc-toggle {
+  flex: 0 0 auto; display: flex; justify-content: flex-end; align-items: flex-start;
+  min-width: 1.8rem; margin: 0.625em 0 0; padding: 0; border: 0; background: none; cursor: pointer;
+  font: inherit; color: var(--ink-soft); -webkit-tap-highlight-color: transparent;
+}
+.toc-toggle:hover, .toc-toggle:focus-visible { color: var(--link); }
+.toc-toggle::after {
+  content: ""; flex: 0 0 auto; width: 0.9rem; height: 0.9rem; margin-top: 0.1em;
+  background-color: currentcolor; transition: transform 0.15s;
+  -webkit-mask: var(--md-nav-icon--next) center / contain no-repeat; mask: var(--md-nav-icon--next) center / contain no-repeat;
+}
+.toc-open > .toc-toggle::after { transform: rotate(90deg); }
+.sod .toc-toggle { margin-top: 0.25rem; }
+html.toc-collapse .sod .md-nav__item:has(.md-nav__link--active) > .md-nav__link { color: var(--link); }
+
+/* ---------- Header: the site name stays while reading (a click to the home page from anywhere) ----------
+   The theme swaps it for the page title when the page is scrolled; here it never goes away. */
+.md-header__title .md-header__topic:first-child,
+.md-header__title--active .md-header__topic:first-child { opacity: 1; pointer-events: auto; transform: none; z-index: 0; }
+.md-header__title .md-header__topic + .md-header__topic { display: none; }
+
+/* links to the previous / next part at the end of a text (overrides/partials/pager.html) — like the book's ones */
+.md-typeset .site-pager { grid-template-columns: 1fr 1fr; }
+
+/* ---------- Phones and tablets ---------- */
+@media screen and (max-width: 59.984375em) {
+  /* less empty space between the header and the text */
+  .md-main__inner { margin-top: 0.6rem; }
+  .md-content__inner { padding-top: 0.2rem; }
+  .md-content__inner::before { height: 0; }
+  .home-hero { padding-top: 0.4rem; }
+}
+
+/* phones: the page does not spring back at its top and bottom (iPhone's elastic bounce, Android's stretch) */
+html, body { overscroll-behavior-y: none; }
+
+/* ---------- Telegram's browser on iPhone: nothing shows through above the header ----------
+   Telegram draws the page also above its window, under its see-through top bar, so text scrolled past
+   the top showed above our header. A ::before on the header does not help there (WebKit cuts fixed and
+   sticky elements at the window's edge). .top-fill (overrides/main.html) is an ordinary element of the
+   page, one window tall, in the page colour; reading.js moves it with the page so that its lower edge
+   stays behind the header, in the middle of it: if it is a moment late while the page flies by, that is
+   hidden behind the header too. So it always covers everything above the window.
+   It used to be moved by a scroll-linked animation worked out from the height of the page and of the window.
+   That failed twice: Yandex Browser on Android (04.12.2026) and Brave on iPhone (06.12.2026) — when the
+   height of the page changed after it was first drawn (the fonts arrive, a topic is chosen in a rubric), the
+   sheet slid down over the text, and large blank areas showed in place of the text. Now its place comes from
+   the scroll position alone, and it is shown only where reading.js has found Telegram's browser on iPhone or
+   iPad (html.top-fill-on); everywhere else, and without the script, it is not shown at all. */
+.top-fill { display: none; }
+html.top-fill-on .top-fill {
+  display: block; position: absolute; left: 0; right: 0; top: calc(1.2rem - 100vh); height: 100vh;
+  background-color: var(--paper); z-index: 3; pointer-events: none; will-change: transform;
+}
+@media print { .top-fill { display: none !important; } }
+
+/* ---------- Footnote shown in place ----------
+   Pressing a footnote number opens its text in a small box next to the number (reading.js);
+   on phones the box lies at the bottom of the screen. The list of footnotes at the end stays. */
+.fn-pop {
+  position: absolute; z-index: 5; box-sizing: border-box; width: min(26rem, calc(100vw - 1.6rem)); max-height: 60vh; overflow-y: auto;
+  background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: 2px;
+  box-shadow: 0 4px 24px rgba(0,0,0,.18); padding: 0.8rem 2.2rem 0.8rem 1rem;
+  font-size: 0.72rem; line-height: 1.55; overscroll-behavior: contain;
+}
+.fn-pop p { margin: 0 0 0.6em; }
+.fn-pop p:last-child { margin-bottom: 0; }
+.fn-pop a { color: var(--link); }
+.fn-pop .kn-fnback { display: none; }
+.fn-pop__num { font-weight: 700; color: var(--ink-soft); margin-right: 0.35em; }
+.fn-pop__close {
+  position: absolute; top: 0.3rem; right: 0.35rem; width: 1.6rem; height: 1.6rem; border: 0; background: none; cursor: pointer;
+  color: var(--ink-soft); font: 400 1.1rem/1 var(--md-text-font-family);
+}
+.fn-pop__close:hover { color: var(--ink); }
+.md-typeset .kn-fnref a.is-open { background: var(--quote-bg); border-radius: 2px; }
+@media screen and (max-width: 44.9375em) {
+  .fn-pop {
+    position: fixed; left: 0; right: 0; bottom: 0; top: auto !important; width: auto; max-height: 55vh;
+    border-width: 1px 0 0; border-radius: 0; padding: 1rem 2.6rem calc(1rem + env(safe-area-inset-bottom)) 1rem;
+    font-size: 0.75rem; box-shadow: 0 -4px 24px rgba(0,0,0,.2);
+  }
+}
+
+/* ---------- Footnotes in the margin (reading.js) ----------
+   Wide screens: a short footnote stands to the right of the text, level with its number; a thin rule on its left,
+   the text's face in small type. Pointing at the number or at the note lights both of them. */
+.sidenote {
+  position: absolute; z-index: 1; box-sizing: border-box; margin: 0;
+  padding-left: 0.75rem; border-left: 1px solid var(--rule);
+  font-family: var(--md-text-font-family); font-size: 0.64rem; line-height: 1.55; color: var(--ink-soft);
+  hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word;
+  transition: color .15s, border-color .15s;
+}
+.sidenote p { margin: 0 0 0.5em; }
+.sidenote p:last-child { margin-bottom: 0; }
+.sidenote em { font-style: italic; }
+.sidenote a { color: var(--link); }
+.sidenote__num { font-weight: 700; color: var(--ink); margin-right: 0.4em; }
+/* a long footnote: six lines, then «Дальше ↓» (Inter, like the site's other small controls) */
+.sidenote.is-long:not(.is-open) .sidenote__body {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; line-clamp: 6; overflow: hidden;
+}
+.sidenote.is-long:not(.is-open) .sidenote__body p { display: inline; }
+.sidenote.is-long:not(.is-open) .sidenote__body p + p::before { content: " "; }
+.sidenote__more {
+  display: block; margin: 0.3em 0 0; padding: 0; border: 0; background: none; cursor: pointer;
+  font: 400 0.95em/1.4 var(--sans); color: var(--link);
+}
+.sidenote__more:hover { text-decoration: underline; text-underline-offset: 3px; }
+.sidenote.is-lit { color: var(--ink); border-left-color: var(--link); }
+.md-typeset .kn-fnref a.is-lit { background: var(--quote-bg); border-radius: 2px; }
+@media (prefers-reduced-motion: reduce) { .sidenote { transition: none; } }
+@media print { .sidenotes { display: none; } }
+
+/* ---------- Word hints (sborka/slovar.py, reading.js) ----------
+   A word from «Словарь» in an article: a dotted line under it; pressing it shows the definition in the same
+   box as a footnote. cursor: pointer is needed on iPhone — without it a press on plain text is not a click. */
+.md-typeset .tip {
+  text-decoration: underline dotted; -webkit-text-decoration: underline dotted;
+  text-decoration-color: var(--ink-soft); -webkit-text-decoration-color: var(--ink-soft);
+  text-decoration-thickness: 1px; text-underline-offset: 0.24em;
+  cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+}
+.md-typeset .tip.is-open { background: var(--quote-bg); border-radius: 2px; }
+.md-typeset .tip:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+@media (hover: hover) { .md-typeset .tip:hover { background: var(--quote-bg); border-radius: 2px; } }
+.fn-pop--tip strong { color: var(--ink); }
+.fn-pop .tip-more { margin-top: 0.6em; font-size: 0.95em; }
+.fn-pop .tip-dalshe { display: block; margin-top: 0.4em; }
+@media print { .md-typeset .tip { text-decoration: none; } }
+
+/* ---------- Book: place in the book and the next chapter right after the text (sborka/kniga.py) ---------- */
+.md-typeset .kn-after {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.4rem 1.5rem;
+  margin: 2.6rem 0 0; font-size: 0.8em; line-height: 1.45; color: var(--ink-soft);
+}
+.md-typeset .kn-after-next { font-weight: 700; margin-left: auto; text-align: right; }
+
+/* «Продолжить» — the chapter the reader stopped at (reading.js): on the book's first page (the only button there:
+   reading.js makes the row under the line of dates) and on the home page */
+.md-typeset .kn-buttons .kn-resume { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ---------- «Читайте также» at the end of a text (overrides/partials/dalshe.html) ---------- */
+.md-typeset .dalshe { margin: 3.5rem 0 0; }
+.md-typeset .site-pager + .dalshe { margin-top: 1.4rem; }
+.md-typeset .dalshe-h {
+  margin: 0 0 0.7rem; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft);
+}
+.md-typeset .dalshe ul { list-style: none; margin: 0; padding: 0; }
+.md-typeset .dalshe ul li { margin: 0 0 0.45rem; }
+.md-typeset .dalshe li a { font-weight: 700; color: var(--ink); line-height: 1.4; }
+.md-typeset .dalshe li a:hover { color: var(--link); }
+.md-typeset .dalshe-all { margin: 0.9rem 0 0; font-size: 0.82em; }
+
+/* ---------- «Словарь» (docs/slovar.md): one alphabetical list, a word and its short definition ---------- */
+.md-typeset .slovar > p { margin: 0 0 0.85em; scroll-margin-top: 4rem; }
+.md-typeset .slovar > p > strong:first-child { scroll-margin-top: 4rem; }
+.md-typeset .slovar > p:has(> strong:target) { background: var(--quote-bg); box-shadow: 0 0 0 0.35rem var(--quote-bg); border-radius: 2px; }
+.md-typeset .slovar .sl-more { display: block; margin-top: 0.15em; font-size: 0.82em; color: var(--ink-soft); }
+
+/* ---------- «Страница не найдена» (overrides/404.html): the home page and the rubrics ---------- */
+.md-typeset ul.nf-links { list-style: none; margin: 0; padding: 0; }
+.md-typeset ul.nf-links li { margin: 0 0 0.5rem; }
+.md-typeset ul.nf-links a { font-weight: 700; color: var(--ink); }
+.md-typeset ul.nf-links a:hover { color: var(--link); }
+
+/* ---------- Line under the text of the 404 page (overrides/404.html) ---------- */
+.md-typeset .feedback { margin: 2.2rem 0 0; font-size: 0.78em; color: var(--ink-soft); }
+
+/* ---------- Phones: text size ---------- */
+@media screen and (max-width: 44.9375em) {
+  /* more words in a line: 17 px instead of 18 px — the lower end of the book geometry (17–18 px, decision of the
+     user 07.12.2026; before — 16 px) */
+  .md-typeset { font-size: 0.85rem; }
+  .md-typeset .home { font-size: 0.9rem; }
+}
+
+/* ---------- Book contents: no bullets; the chapters under a section open when the arrow is pressed (reading.js) ---------- */
+.md-typeset .kn-contents ul { list-style: none; margin-left: 0; padding-left: 0; }
+.md-typeset .kn-contents ul li { margin-left: 0; }
+.md-typeset .kn-contents > ul > li { position: relative; padding-left: 1.5rem; margin-bottom: 0.55em; }
+.md-typeset .kn-contents ul ul { margin: 0.35em 0 0.7em; padding-left: 0; }
+.md-typeset .kn-contents ul ul li { margin-bottom: 0.3em; font-size: 0.93em; line-height: 1.45; }
+.md-typeset .kn-contents ul ul a { color: var(--ink); }
+.md-typeset .kn-contents ul ul a:hover { color: var(--link); }
+.kn-toggle {
+  position: absolute; left: -0.25rem; top: 0.05em; width: 1.5rem; height: 1.5rem; padding: 0; border: 0; background: none; cursor: pointer; color: var(--ink-soft);
+}
+.kn-toggle::before {
+  content: ""; display: block; width: 1rem; height: 1rem; margin: auto; background-color: currentcolor; transition: transform 0.15s;
+  -webkit-mask: var(--md-nav-icon--next) center / contain no-repeat; mask: var(--md-nav-icon--next) center / contain no-repeat;
+}
+.kn-toggle:hover { color: var(--link); }
+.kn-contents li.is-open > .kn-toggle::before { transform: rotate(90deg); }
+.kn-contents.is-folding li:not(.is-open) > ul { display: none; }
+.md-typeset .kn-contents-all { margin: -0.4em 0 1.2em; font-size: 0.78em; }
+.md-typeset .kn-contents-all button { padding: 0; border: 0; background: none; cursor: pointer; font: inherit; color: var(--ink-soft); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+.md-typeset .kn-contents-all button:hover { color: var(--link); }
+
+/* ---------- List dots: one and the same dot on the whole site (decision of the user 06.12.2026) ----------
+   Every bulleted list (Markdown «- …», <ul>) and the contents of a book without sections
+   get the same dot: the sign «•», colour var(--ink-soft), normal weight even in bold text, the size of the text.
+   No other markers (disc, circle, square, «–»): a new list with its own dot takes these values.
+   Not in the book «Учение о монотеизме» (its lists are ul.kn-list, see above): the user decided to leave it as it is.
+   :where() keeps the weight of the selector low, so lists with «list-style: none» stay without a dot. */
+.md-typeset ul:where(:not(.kn-list)) { list-style-type: "•\00a0\00a0"; }
+.md-typeset ul:where(:not(.kn-list)) > li::marker { color: var(--ink-soft); font-weight: 400; }
+/* contents without sections (a flat list of chapters): the same dot in the empty space to the left of each chapter */
+.md-typeset .kn-contents:not(:has(ul ul)) > ul > li::before {
+  content: "•"; position: absolute; left: 0.35rem; top: 0; color: var(--ink-soft); font-weight: 400;
+}
+
+/* ==========================================================================
+   Reading pages in the manner of the Austrian Institute Papers (austrian-institute.org), decision of the user
+   06.12.2026. Taken over: the title block (labels and a double rule), the translator's note as a box,
+   reading time, «Наверх», the section being read marked in «Содержание», underlined links in the text,
+   headings and last lines without lonely words, print. Kept as before: the warm paper and soft ink, the site's
+   headings, text ragged on the right, the path above the title in ordinary letters. Green, a drop cap,
+   Golos Text for the labels — chosen by the user (07.12.2026: Inter instead, see «Typefaces»).
+   ========================================================================== */
+
+/* ---------- Header: the rubrics after the site name (no ☰ menu any more) ---------- */
+.site-rubriki { display: none; }
+@media screen and (min-width: 60em) {
+  .site-rubriki { display: flex; align-items: baseline; gap: 1.3rem; margin-left: 1.8rem; font-family: var(--sans); font-size: 0.66rem; font-weight: 500; }
+  .md-header .site-rubriki a { color: var(--ink-soft); text-decoration: none; }
+  .md-header .site-rubriki a:hover { color: var(--ink); }
+  .md-header .site-rubriki a.is-active { color: var(--ink); text-decoration: underline; text-decoration-color: var(--link);
+    text-decoration-thickness: 2px; text-underline-offset: 0.45em; }
+}
+@media screen and (max-width: 76.234375em) { .md-header__title { margin-left: 0.8rem; } }
+/* «Содержание» in the header: phones and tablets, on pages that have it; it opens the sheet from below */
+.md-header .sod-button {
+  display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.4rem 0.5rem;
+  font-family: var(--sans); font-size: 0.66rem; font-weight: 500; color: var(--ink); -webkit-tap-highlight-color: transparent;
+}
+.md-header .sod-button svg { width: 1.1rem; height: 1.1rem; fill: currentcolor; flex: none; }
+@media screen and (min-width: 76.25em) { .md-header .sod-button { display: none; } }
+@media screen and (max-width: 22.5em) { .md-header .sod-button span { display: none; } }   /* the narrowest phones: the sign alone */
+
+/* ---------- Search in the header: a magnifier, not a field (decision of the user 07.12.2026) ----------
+   Wide screens (from 60em, where Material shows a grey field): only the magnifier, in line with the theme switch —
+   no box, muted ink, copper on hover over a soft shaded square. A click on it (or «/», «s», «f») opens Material's
+   own search, unchanged: the field slides in over the right part of the header — paper, a copper hairline —
+   with the results under it; Esc or a click outside closes it. Phones and tablets keep Material's search as is.
+   The rest of a word, grey behind the typed letters (search.suggest, → takes it; decision of the user 07.12.2026):
+   secondary ink like the placeholder — --ink-subtle is never for text; the field and the grey rest in one face
+   (Inter, as all of search — the field itself was left in the text's serif) and, on wide screens, one size, or
+   the grey letters would not stand under the typed ones. */
+.md-search__input, .md-search__suggest { font-family: var(--sans); }
+.md-search__suggest { color: var(--ink-soft); }
+@media screen and (min-width: 60em) {
+  .md-header__inner { position: relative; }
+  .md-header .md-header__button[for="__search"] {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 1.8rem; height: 1.8rem; margin: 0 0.3rem 0 0.1rem; padding: 0; border-radius: 4px;
+    color: var(--ink-soft); transition: color 0.15s ease, background-color 0.15s ease;
+  }
+  .md-header .md-header__button[for="__search"]:hover { color: var(--link); background-color: var(--quote-bg); }
+  .md-header .md-header__button[for="__search"] svg { width: 1.1rem; height: 1.1rem; }
+  /* the field: out of the header's row, over its right part; transparent until search is opened (it still takes
+     focus — Material opens search when the field gets it: «/», «s», «f», Tab) */
+  .md-header .md-search {
+    position: absolute; top: 0; right: 0.6rem; z-index: 3;
+    display: flex; align-items: center; height: 100%; padding: 0; width: min(30rem, calc(100% - 1.2rem));
+    opacity: 0; pointer-events: none; transform: translateY(-0.25rem);   /* not hidden: the field must take focus («/») */
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search { opacity: 1; pointer-events: auto; transform: none; }
+  .md-header .md-search .md-search__inner,
+  [data-md-toggle="search"]:checked ~ .md-header .md-search .md-search__inner { float: none; width: 100%; padding: 0; }
+  .md-header .md-search .md-search__form,
+  [data-md-toggle="search"]:checked ~ .md-header .md-search .md-search__form {
+    height: 2rem; border: 1px solid var(--link); border-radius: 4px; background-color: var(--paper); box-shadow: none; color: var(--ink);
+  }
+  .md-header .md-search .md-search__input { color: var(--ink); font-size: 0.72rem; }
+  .md-header .md-search .md-search__suggest { font-size: 0.72rem; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search .md-search__input::placeholder { color: var(--ink-soft); }
+  .md-header .md-search .md-search__icon { color: var(--ink-soft); }
+  /* the results: right under the field, the same paper and hairline, a soft shadow */
+  .md-header .md-search .md-search__output { top: 2.25rem; border: 1px solid var(--rule); border-radius: 4px; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search .md-search__output { box-shadow: 0 0.4rem 1.2rem rgba(0, 0, 0, 0.12); }
+  .md-header .md-search .md-search__scrollwrap { width: 100%; background-color: var(--paper); }
+  /* the page under the open search: a light veil instead of Material's dark one */
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__overlay { background-color: rgba(20, 20, 19, 0.18); }
+}
+
+/* ---------- «Содержание» (overrides/partials/sod.html) ----------
+   The parts or chapters of the text being read, the section with the page open, and under the page its own
+   headings; the heading being read is marked (a shaded row with a green bar). */
+.sod-nav { font-family: var(--sans); font-size: 0.62rem; line-height: 1.4; color: var(--ink-soft); padding: 0 0.4rem 1.2rem 0.2rem; }
+.sod-head { display: flex; align-items: center; margin: 0 0 0.6rem; padding: 0; }
+.sod-label { font-size: 0.5rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--link); }
+.sod-handle, .sod-close, .sod-rubric { display: none; }
+.md-typeset .sod-work, .sod-work { display: block; margin: 0.3rem 0 0.5rem; padding: 0 0.4rem; font-family: var(--md-text-font-family);
+  font-size: 0.68rem; font-weight: 700; line-height: 1.35; color: var(--ink); }
+.sod-work:hover { color: var(--link); }
+.sod-list { list-style: none; margin: 0; padding: 0; }
+.sod-list .sod-list { padding-left: 0.7rem; }
+.sod-row { display: flex; align-items: flex-start; }
+.sod-link {
+  display: block; flex: 1 1 auto; min-width: 0; margin-top: 2px; padding: 0.25rem 0.4rem;
+  border-left: 2px solid transparent; border-radius: 2px; color: var(--ink-soft);
+}
+.sod-link:hover { background: var(--quote-bg); color: var(--ink); }
+.sod-link.is-current { color: var(--ink); font-weight: 700; }
+.sod-toggle {
+  flex: none; display: flex; align-items: center; justify-content: center; width: 1.4rem; height: 1.4rem; margin-top: 2px;
+  padding: 0; border: 0; background: none; cursor: pointer; color: var(--ink-soft); -webkit-tap-highlight-color: transparent;
+}
+.sod-toggle::before {
+  content: ""; width: 0.8rem; height: 0.8rem; background-color: currentcolor; transition: transform 0.15s;
+  -webkit-mask: var(--md-nav-icon--next) center / contain no-repeat; mask: var(--md-nav-icon--next) center / contain no-repeat;
+}
+.sod-toggle:hover, .sod-toggle:focus-visible { color: var(--link); }
+.sod-section.is-open > .sod-row > .sod-toggle::before { transform: rotate(90deg); }
+.sod-section:not(.is-open) > .sod-list { display: none; }
+/* the page's own headings (the theme's «На этой странице», placed under the page) */
+.sod .md-nav { font-size: inherit; line-height: inherit; }
+.sod .md-nav--secondary { margin: 0 0 0.3rem 0.7rem; }
+.sod .md-nav--secondary > .md-nav__title { display: none; }
+.sod-body > .md-nav--secondary { margin-left: 0; }
+.sod .md-nav__list { padding: 0; }
+.sod .md-nav__item { padding: 0; }
+.sod .md-nav__link {
+  margin: 2px 0 0; padding: 0.25rem 0.4rem; border-left: 2px solid transparent; border-radius: 2px; color: var(--ink-soft);
+}
+.sod .md-nav__link:hover { background: var(--quote-bg); color: var(--ink); }
+.sod .md-nav__link--active { background: var(--quote-bg); color: var(--link); border-left-color: var(--link); font-weight: 600; }
+html.toc-collapse .sod .md-nav__item:has(.md-nav__link--active) > .md-nav__link { color: var(--link); }
+.sod .md-nav .md-nav { padding-left: 0.6rem; }
+/* sub-headings open only under the heading being read (pages with `toc_collapse: true`: by the arrow) */
+.sod .md-nav__item > .md-nav { display: none; }
+.sod .md-nav__item:has(.md-nav__link--active) > .md-nav { display: block; }
+
+/* Phones and tablets: a sheet from below, up to three quarters of the screen. It opens with «Содержание» in the
+   header and closes with ×, a tap on the darkened page, a swipe down on its top, or a heading pressed in it
+   (reading.js). Rules over the theme's phone menu: the theme writes the sidebar's top and height into the page. */
+@media screen and (max-width: 76.234375em) {
+  .md-sidebar--primary.sod {
+    position: fixed; top: auto !important; bottom: 0; left: 0; right: 0; z-index: 6;
+    width: auto; max-width: 40rem; height: auto !important; max-height: 78vh; max-height: 78dvh; margin: 0 auto; padding: 0;
+    display: flex; flex-direction: column;
+    background: var(--paper); border: 1px solid var(--rule); border-bottom: 0; border-radius: 0.8rem 0.8rem 0 0;
+    overflow: hidden;   /* else the top of the list (its own background) covers the rounded corners */
+    box-shadow: 0 -0.4rem 2rem rgba(0, 0, 0, 0.22);
+    transform: translateY(105%); visibility: hidden;
+    transition: transform 0.25s cubic-bezier(.4, 0, .2, 1), visibility 0s 0.25s;
+  }
+  [data-md-toggle=drawer]:checked ~ .md-container .md-sidebar--primary.sod {
+    transform: translateY(0); visibility: visible; box-shadow: 0 -0.4rem 2rem rgba(0, 0, 0, 0.22);
+    transition: transform 0.25s cubic-bezier(.4, 0, .2, 1);
+  }
+  /* The title (.sod-head) stands still and only the list under it scrolls (.sod-body), so the scroll line
+     starts at the first words of the list, not at the top of the sheet (decision of the user 07.12.2026). */
+  .md-sidebar--primary.sod .md-sidebar__scrollwrap {
+    position: static; flex: 1 1 auto; min-height: 0; height: auto !important; margin: 0;
+    display: flex; flex-direction: column; overflow: hidden; scroll-snap-type: none; scrollbar-gutter: auto;
+  }
+  .md-sidebar--primary.sod .md-sidebar__inner { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; padding: 0; }
+  .sod-nav { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; font-size: 0.75rem; padding: 0; }
+  .sod-head { flex: none; margin: 0; padding: 1rem 0.8rem 0.6rem 1.2rem; background: var(--paper); touch-action: none; }
+  .sod-body {
+    flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain;
+    padding: 0.4rem 0.8rem calc(1.2rem + env(safe-area-inset-bottom));
+    scrollbar-color: var(--md-default-fg-color--lighter) #0000;
+  }
+  .sod-body:focus-within, .sod-body:hover { scrollbar-color: var(--md-accent-fg-color) #0000; }
+  .sod-handle { display: block; position: absolute; top: 0.4rem; left: 50%; width: 2.2rem; height: 0.22rem; margin-left: -1.1rem; border-radius: 0.2rem; background: var(--rule); }
+  .sod-label { font-size: 0.6rem; }
+  .sod-close { display: flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; margin: -0.5rem -0.3rem -0.5rem auto; cursor: pointer; color: var(--ink-soft); }
+  .sod-close svg { width: 1.2rem; height: 1.2rem; fill: currentcolor; }
+  /* «← рубрика» under the sheet's title: always in sight, the list scrolls under it */
+  .sod-head { flex-wrap: wrap; }
+  .sod-rubric { display: block; flex: 0 0 100%; order: 3; margin-top: 0.5rem; font-size: 0.7rem; font-weight: 500; color: var(--link); }
+  .md-typeset .sod-work, .sod-work { font-size: 0.8rem; padding: 0 0.5rem; }
+  .sod-link, .sod .md-nav__link { padding: 0.45rem 0.5rem; }
+  .sod-toggle { width: 2.2rem; height: 2.2rem; }
+  .sod .toc-toggle { margin-top: 0; padding: 0.45rem 0.4rem 0.45rem 0.6rem; }
+  /* the page under the sheet does not scroll */
+  html:has(#__drawer:checked) { overflow: hidden; }
+}
+@media print { .sod, .sod-button { display: none !important; } }
+
+/* ---------- Title block: a double rule under the title and the author lines ---------- */
+.md-typeset > :is(.kn-book, .kn-meta),
+.md-main__inner:has(> .sod[data-sod="work"]) .md-typeset > h1:first-of-type:not(:has(+ :is(.kn-subtitle, .kn-book, .kn-meta))) {
+  position: relative; padding-bottom: 1.1rem; margin-bottom: 1.8rem; border-bottom: 1px solid var(--ink);
+}
+.md-typeset > :is(.kn-book, .kn-meta)::after,
+.md-main__inner:has(> .sod[data-sod="work"]) .md-typeset > h1:first-of-type:not(:has(+ :is(.kn-subtitle, .kn-book, .kn-meta)))::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -5px; height: 1px; background: var(--ink);
+}
+.md-typeset > .kn-book .kn-buttons { margin-bottom: 0.2rem; }
+
+/* ---------- Reading time and number of words: a small line above the title (reading.js) ----------
+   There is no path above the title («Главная › рубрика»): the user removed it everywhere, 06.12.2026. */
+.md-typeset p.reading-time { margin: 0 0 0.7rem; font-family: var(--mono); font-size: 0.6rem; line-height: 1.4; color: var(--ink-soft); }
+
+/* ---------- Links in the running text: green, with a thin line under them (not only colour tells them) ----------
+   Words from «Словарь» keep their dotted line; lists of links (contents, «Читайте также») stay without lines. */
+.md-typeset :is(p:not([class]), p.src, p.kn-tr, .source, .kn-src, .kn-fn li) a:not(.headerlink, .md-button, .kn-fnback) {
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, var(--link) 45%, transparent);
+}
+.md-typeset :is(p:not([class]), p.src, p.kn-tr, .source, .kn-src, .kn-fn li) a:not(.headerlink, .md-button, .kn-fnback):hover { text-decoration-color: currentcolor; }
+.md-typeset .kn-fnref a { text-decoration: none !important; }
+
+/* ---------- Headings in even lines, no lonely word on the last line of a paragraph ---------- */
+.md-typeset :is(h1, h2, h3, h4) { text-wrap: balance; }
+.md-typeset p { text-wrap: pretty; }
+
+/* ---------- Running text: Russian hyphenation (html lang="ru"), so the right edge does not jump on a phone ----------
+   Left-aligned, not justified: the user did not want the wide gaps of justified text in a narrow column, 06.12.2026. */
+.md-typeset :is(p:not([class]), li) {
+  -webkit-hyphens: auto; hyphens: auto;
+  hyphenate-limit-chars: 6 3 3;                                          /* Chrome, Firefox: words of 6+ letters, 3+ on each side */
+  -webkit-hyphenate-limit-before: 3; -webkit-hyphenate-limit-after: 3;   /* Safari */
+}
+
+/* ---------- «Наверх»: a round button at the bottom right, after 400 px of reading (reading.js) ---------- */
+.to-top {
+  display: none; position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: 4;
+  width: 2rem; height: 2rem; padding: 0; border: 0; border-radius: 1rem; cursor: pointer;
+  align-items: center; justify-content: center;
+  background: var(--link); color: var(--paper); box-shadow: 0 0.3rem 0.8rem rgba(0, 0, 0, 0.25);
+  -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+}
+.to-top.is-shown { display: flex; }
+.to-top svg { width: 1rem; height: 1rem; }
+@media (hover: hover) { .to-top:hover { background: var(--link-hover); } }
+.to-top:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+/* a footnote or a word hint open, or «Содержание» open: the button steps aside */
+body:has(.fn-pop) .to-top, html:has(#__drawer:checked) .to-top { display: none; }
+/* a footnote in the margin passes under the button (reading.js): the button fades out until it has passed */
+.to-top { transition: opacity .15s; }
+.to-top.is-under-note { opacity: 0; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .to-top { transition: none; } }
+@media screen and (max-width: 44.9375em) { .to-top { right: 0.8rem; bottom: 0.8rem; } }
+
+/* ---------- Pictures over the page (reading.js, sborka/skany.py; decision of the user 11.12.2026) ----------
+   A scan or a picture in the text opens over the page in PhotoSwipe's window (assets/photoswipe-5.4.4/, its own
+   rules are loaded before this file). Here only what differs: behind the picture the dark paper of the dark scheme,
+   solid (in both schemes — a scan is read best on a dark ground, and the text does not show through), the light
+   paper for the buttons, the counter «3 из 16» in Plex Mono, as the other service labels. */
+.md-typeset a.skan { cursor: zoom-in; }
+.pswp {
+  --pswp-bg: #141413;
+  --pswp-placeholder-bg: #1d1c1a;
+  --pswp-icon-color: #faf8f4;
+  --pswp-icon-color-secondary: #3a3833;
+  --pswp-icon-stroke-color: #3a3833;
+}
+.pswp__counter { font-family: var(--mono); font-size: 13px; letter-spacing: 0.02em; }
+.pswp__error-msg { font-family: var(--sans); }
+.pswp__button:focus-visible { outline: 2px solid #d48a4b; outline-offset: -6px; }
+
+/* ---------- Print: only the text ---------- */
+@media print {
+  .md-header, .md-footer, .reading-time, .to-top, .reading-progress, .resume-note, .md-typeset .headerlink { display: none !important; }
+  .md-content { max-width: none; margin: 0; }
+  .md-typeset { font-size: 11pt; color: #000; }
+  .md-typeset a { color: inherit; text-decoration: none; }
+  .md-typeset :is(h2, h3, h4) { break-after: avoid; }
+  .md-typeset :is(blockquote, table, .kn-ar, .kn-tr) { break-inside: avoid; }
+}
